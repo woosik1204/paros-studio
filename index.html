@@ -393,6 +393,17 @@ footer .brand.wordmark{display:flex;flex-direction:column;width:140px;font-famil
 footer .wordmark .wm-paros{font-size:27px}
 footer .wordmark .wm-studio{font-size:15.5px;margin-top:7px}
 @media(max-width:560px){.logo{width:108px}.wm-paros{font-size:20px}.wm-studio{font-size:12px;margin-top:5px}}
+
+/* Photo framing fix + tagline */
+.proc-row{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.proc-fig .proc-row img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:center}
+@media(max-width:560px){.proc-row{grid-template-columns:repeat(2,1fr)}.proc-row img:first-child{grid-column:1/-1}}
+.case-side img.ba{aspect-ratio:1400/930}
+.case-side img.pink{aspect-ratio:4/4.4;object-position:50% 35%}
+@media(min-width:900px){.case-side{grid-template-rows:1fr auto}.case-side img.pink{flex:1 1 0;min-height:0;aspect-ratio:auto}}
+.tagline{display:block;font-family:var(--sans);font-size:21px;font-weight:700;letter-spacing:-.02em;text-transform:none;color:var(--ink);line-height:1.4}
+.brand .tagline{margin-top:14px}
+p.tagline{color:var(--panel-ink);margin-bottom:10px}
 </style>
 </head>
 <body>
@@ -417,7 +428,7 @@ footer .wordmark .wm-studio{font-size:15.5px;margin-top:7px}
 <header class="hero" id="top">
   <div class="wrap hero-grid">
     <div>
-      <div class="brand">PAROS STUDIO<small data-i18n="brandSub">서울 · 디스플레이 오브제 제작 스튜디오</small></div>
+      <div class="brand">PAROS STUDIO<strong class="tagline" data-i18n="tagline">오브제계의 명품</strong><small data-i18n="brandSub">서울 · 디스플레이 오브제 제작 스튜디오</small></div>
       <h1 data-i18n="heroH1">3D 프린팅이 아니라,<br><span class="hl">완성된 오브제</span>를 만듭니다</h1>
       <p data-i18n="heroP">팝업·매장용 대형 디스플레이 오브제부터 시딩 패키지, 목업, 조형물까지. 설계와 출력은 시작일 뿐입니다 — 조립, 퍼티·샌딩, 프라이머·도장, 양각 레터링, 바니쉬와 검수까지 손으로 마감해, 출력물 티가 나지 않는 완성품을 납품합니다.</p>
       <div class="hero-cta">
@@ -487,8 +498,8 @@ footer .wordmark .wm-studio{font-size:15.5px;margin-top:7px}
         </div>
       </article>
       <div class="case-side">
-        <figure><img src="images/offlow-pink.jpg" alt="핑크 OFFLOW 대형 디스플레이 오브제 세 개와 그 앞의 실물 제품" loading="lazy" style="object-position:50% 52%"><figcaption data-i18n="cap1">실물 vs 디스플레이 크기 비교</figcaption></figure>
-        <figure><img src="images/finish-before-after.jpg" alt="퍼티로 이음선을 메운 출력 직후 상단면과 도장·레터링까지 완성된 상단면 비교" loading="lazy"><figcaption data-i18n="cap2">출력 직후 → 마감 완성</figcaption></figure>
+        <figure><img src="images/offlow-pink.jpg" alt="핑크 OFFLOW 대형 디스플레이 오브제 세 개와 그 앞의 실물 제품" loading="lazy" class="pink"><figcaption data-i18n="cap1">실물 vs 디스플레이 크기 비교</figcaption></figure>
+        <figure><img src="images/finish-before-after.jpg" class="ba" alt="퍼티로 이음선을 메운 출력 직후 상단면과 도장·레터링까지 완성된 상단면 비교" loading="lazy"><figcaption data-i18n="cap2">출력 직후 → 마감 완성</figcaption></figure>
       </div>
     </div>
     <div class="strip">
@@ -580,7 +591,7 @@ footer .wordmark .wm-studio{font-size:15.5px;margin-top:7px}
         </div>
       </article>
       <article class="product">
-        <img src="images/seeding-package.jpg" alt="열어둔 레드 시딩 패키지 안에 제품 박스 네 개를 담은 모습" loading="lazy" style="object-position:50% 38%">
+        <img src="images/seeding-package.jpg" alt="열어둔 레드 시딩 패키지 안에 제품 박스 네 개를 담은 모습" loading="lazy" style="object-position:50% 92%">
         <div class="body">
           <span class="badge" data-i18n="made3">주문 제작</span>
           <h3 data-i18n="p3t">브랜드 디스플레이 오브제 / 시딩 패키지</h3>
@@ -597,7 +608,7 @@ footer .wordmark .wm-studio{font-size:15.5px;margin-top:7px}
     <p class="en">Process</p>
     <h2 data-i18n="procH">상담부터 납품까지,<br>마감 공정을 숨기지 않습니다</h2>
     <p class="lead" data-i18n="procLead">조립부터 검수까지, 출력 이후에도 다섯 가지 손작업 공정이 이어집니다. 완성품의 품질은 거기서 갈립니다.</p>
-    <figure class="proc-fig"><img src="images/toner-masking.jpg" alt="양각 레터링을 보호하며 마스킹 테이프를 붙인 대형 토너 오브제 세 개" loading="lazy"><figcaption data-i18n="procCap">레터링 마스킹 과정 — 도장 전 손작업</figcaption></figure>
+    <figure class="proc-fig"><div class="proc-row"><img src="images/masking-1.jpg" alt="양각 레터링 둘레에 마스킹 테이프를 붙인 대형 토너 오브제 세 개" loading="lazy"><img src="images/masking-2.jpg" alt="마스킹한 양각 글자에 에어브러시로 색을 올리는 장면" loading="lazy"><img src="images/masking-3.jpg" alt="도색한 양각 글자를 칼끝으로 다듬는 장면" loading="lazy"></div><figcaption data-i18n="procCap">레터링 마스킹 → 에어브러시 도색 → 손 마감</figcaption></figure>
     <div class="steps">
       <div class="step"><div class="n">1</div><div><h3><span data-i18n="s1t">상담 · 샘플 접수</span> <span class="when" data-i18n="s1w">· 사진 또는 실물 샘플</span></h3><p data-i18n="s1p">만들 제품의 사진이나 실물 샘플을 보내주세요. 실물을 직접 보고 치수를 재면 비율과 색상을 더 정확하게 재현할 수 있습니다. 보내주신 샘플은 제작 후 반납해 드립니다. 원하는 크기, 수량, 행사 일정을 함께 알려주시면 가능 여부와 견적을 먼저 확정합니다.</p></div></div>
       <div class="step hand"><div class="n">2</div><div><h3 data-i18n="s2t">축소 시안(샘플링) 확인</h3><p data-i18n="s2p">본 제작 전에 희망 크기보다 작은 축소 시안을 먼저 만들어 보내드립니다. 예를 들어 실물 5배 크기(55cm)를 원하시면 약 2배 크기로 먼저 제작해, 이렇게 나온 형태가 본 제작에서는 그대로 커진다고 보시면 됩니다. 시안을 보고 색상, 형태, 재질, 마감이 괜찮은지 함께 상담한 뒤 본 제작에 들어갑니다. 샘플링 비용은 본 제작비에서 차감되며, 보내주신 제품 샘플로 대체하실 수도 있습니다. 팬톤·RAL 등 브랜드 컬러 지정도 이 단계에서 확정합니다.</p></div></div>
@@ -638,6 +649,7 @@ footer .wordmark .wm-studio{font-size:15.5px;margin-top:7px}
   <div class="wrap">
     <div class="funnel">
       <p class="en" >Get a Quote</p>
+      <p class="tagline" data-i18n="tagline2">오브제계의 명품, 파로스 스튜디오</p>
       <h2 data-i18n="fH">30초면 문의 준비 끝</h2>
       <p class="lead" data-i18n="fLead">등급과 수량을 고르면 예상 금액과 문의 메시지가 자동으로 만들어집니다. 복사해서 인스타그램 DM으로 보내주세요.</p>
       <p class="sample-note" data-i18n="sampleNote"><b>제품 사진 또는 실물 샘플을 보내주세요.</b> 실물을 직접 보고 치수를 재면 더 정확하게 만들 수 있고, 샘플은 반납해 드립니다. 본 제작 전에는 축소 시안(샘플링)을 먼저 보내 색상·형태·재질·마감을 확인합니다. 샘플링 비용은 본 제작비에서 차감되며, 보내주신 제품 샘플로 대체하실 수도 있습니다.</p>
@@ -728,6 +740,7 @@ footer .wordmark .wm-studio{font-size:15.5px;margin-top:7px}
 (function(){
   var EN={
     navWork:"Work",navSvc:"Services",navShop:"Shop",navPrice:"Pricing",
+    tagline:"Objets, made like luxury",tagline2:"Objets, made like luxury. Paros Studio",
     brandSub:"Seoul · Display object fabrication studio",
     heroH1:"Not 3D printing.<br><span class='hl'>Finished objects.</span>",
     heroP:"Large display objects for pop-ups and retail, seeding packages, mockups and sculpture. Design and printing are only the start — we assemble, fill, sand, prime, paint, letter and inspect by hand, and deliver a finished piece that doesn't look printed.",
@@ -839,7 +852,7 @@ footer .wordmark .wm-studio{font-size:15.5px;margin-top:7px}
     mat3u:"Device housings and cases, long-term installations",
     mat3w:"Rigid and heat-resistant, suited to pieces that must hold their form for a long time.",
     matNote:"Unfamiliar with the material names? That's fine. Tell us about weight, durability, installation period and transport, and we'll choose the right material in consultation. Quotes can vary by material for the same design.",
-    procCap:"Lettering masking — hand work before paint",
+    procCap:"Masking the lettering → airbrushing → finishing by hand",
     q9:"What material is it made of? Is it heavy?",a9:"Mainly PLA (light, smoothest finish), PETG (impact-resistant, good for transport and repeated use), or ABS (strong and heat-resistant), chosen for the job. Lighter than a wood mockup, so even large objects transport and install easily. Tell us the installation period and transport method and we'll recommend the right one.",
     chkH:"Just tell us<br>these four things",
     c1t:"Product photos · sample",c1p:"Front and side photos, or the real product. We measure your sample in hand and return it.",
