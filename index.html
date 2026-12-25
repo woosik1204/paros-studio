@@ -3,204 +3,1001 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Paros Studio | 3D 프린팅 맞춤 제작 · 브랜드 디스플레이</title>
-<meta name="description" content="서울의 3D 프린팅 맞춤 제작 스튜디오. 화장품 용기 목업, 매장 디스플레이 오브제, 시딩 패키지를 설계부터 출력, 도색까지 한 곳에서 제작합니다.">
-<meta property="og:title" content="Paros Studio | 3D 프린팅 맞춤 제작">
-<meta property="og:description" content="목업, 디스플레이 오브제, 시딩 패키지. 설계부터 출력, 도색까지 서울에서 직접 제작합니다.">
-<meta property="og:locale" content="ko_KR">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Paros Studio — 3D 프린팅이 아니라 완성된 오브제를 만듭니다. 팝업·매장용 대형 디스플레이 오브제, 시딩 패키지, 목업·조형물 맞춤 제작. 설계부터 출력, 샌딩, 도장, 양각 레터링, 검수까지.">
+<title>Paros Studio — 디스플레이 오브제 제작 스튜디오</title>
+<link rel="canonical" href="https://woosik1204.github.io/paros-studio/">
 <meta property="og:type" content="website">
-<script>
-  // Bright look during the visitor's daytime (7am–7pm on their device clock), dark at night.
-  (function setTheme() {
-    var h = new Date().getHours();
-    document.documentElement.dataset.theme = h >= 7 && h < 19 ? "light" : "dark";
-    setTimeout(setTheme, 5 * 60 * 1000);
-  })();
-</script>
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="Paros Studio">
+<meta property="og:url" content="https://woosik1204.github.io/paros-studio/">
+<meta property="og:title" content="Paros Studio — 디스플레이 오브제 제작 스튜디오">
+<meta property="og:description" content="팝업·매장용 대형 디스플레이 오브제, 시딩 패키지, 목업. 설계부터 출력, 도장, 레터링까지 서울에서 직접 완성합니다.">
+<meta property="og:image" content="https://woosik1204.github.io/paros-studio/images/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Paros Studio가 제작한 대형 디스플레이 오브제">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://hangeul.pstatic.net" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400..900&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&display=swap">
+<style>
+:root{--bg:#fff;--surface:#fff;--alt:#f6f5f1;--ink:#17181c;--muted:#5d6066;--line:#e3e1da;--panel:#121317;--panel-ink:#f4f2ec;--panel-muted:#b9b6ad;--accent:#8c6239;--accent-soft:#f1e9dd;--radius:4px;--serif:"Inter","Pretendard Variable",Pretendard,sans-serif;--sans:"Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#111214;--surface:#191a1d;--alt:#161719;--ink:#f2f0ea;--muted:#a9a69d;--line:#2e2f33;--panel:#0b0b0d;--accent:#8f97ff;--accent-soft:#1d2040}}
+:root[data-theme=dark]{--bg:#111214;--surface:#191a1d;--alt:#161719;--ink:#f2f0ea;--muted:#a9a69d;--line:#2e2f33;--panel:#0b0b0d;--accent:#8f97ff;--accent-soft:#1d2040}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased;padding-bottom:calc(84px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:88px 0}
+h2{font-family:var(--serif);font-size:clamp(28px,4.6vw,42px);font-weight:600;letter-spacing:-.01em;line-height:1.28;word-break:keep-all}
+.lead{color:var(--muted);margin-top:16px;max-width:660px;font-size:16.5px}
+.en{display:flex;align-items:center;gap:14px;font-size:11.5px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--accent);margin-bottom:18px}
+.en::after{content:"";height:1px;width:44px;background:var(--accent)}
+/* Header — serif wordmark */
+.topbar{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);box-shadow:0 3px 0 -2px var(--ink)}
+.topbar .inner{max-width:1120px;margin:0 auto;padding:16px 24px 14px;display:flex;align-items:center;gap:20px}
+.logo{text-decoration:none;font-family:var(--serif);font-weight:600;font-size:31px;line-height:1;letter-spacing:.005em;white-space:nowrap}
+.logo em{font-style:italic;font-weight:500;color:var(--accent)}
+.logo small{display:block;font-family:var(--sans);font-size:8.5px;font-weight:700;letter-spacing:.34em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.topnav{display:none;gap:30px;margin-left:auto;font-weight:600;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase}
+.topnav a{text-decoration:none;color:var(--muted);padding:6px 0;border-bottom:1px solid transparent}
+.topnav a:hover{color:var(--ink);border-bottom-color:var(--accent)}
+@media(min-width:820px){.topnav{display:flex}}
+.toggles{display:flex;gap:8px;margin-left:auto}
+@media(min-width:820px){.toggles{margin-left:0}}
+.toggles button{min-width:44px;min-height:40px;padding:8px 12px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);font-family:var(--sans);font-weight:700;font-size:12.5px;letter-spacing:.06em;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.toggles button:hover{border-color:var(--ink)}
+/* Hero */
+.hero{padding:64px 0 84px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;gap:48px;align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.02fr .98fr;gap:64px}.hero{padding:84px 0 96px}}
+.brand{font-size:11.5px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--accent)}
+.brand small{display:block;letter-spacing:.08em;font-weight:600;text-transform:none;color:var(--muted);margin-top:8px;font-size:13.5px}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,5.6vw,56px);font-weight:600;letter-spacing:-.012em;line-height:1.22;margin:26px 0 20px;word-break:keep-all}
+.hero h1 .hl{color:var(--accent)}
+.hero p{color:var(--muted);font-size:17px;max-width:540px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:14px 30px;border-radius:8px;font-weight:600;font-size:15.5px;letter-spacing:.02em;text-decoration:none;border:1px solid transparent;cursor:pointer;font-family:inherit;transition:background .18s ease,color .18s ease,border-color .18s ease}
+.btn-primary{background:var(--ink);color:var(--bg)}
+.btn-primary:hover{background:var(--accent);color:#fff}
+.btn-ghost{background:transparent;border-color:var(--ink);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+.hero-facts{display:flex;flex-wrap:wrap;margin-top:40px;border-top:1px solid var(--line);padding-top:20px}
+.hero-facts span{font-size:13.5px;font-weight:600;color:var(--muted);padding:2px 16px 2px 0;margin-right:16px;border-right:1px solid var(--line)}
+.hero-facts span:last-child{border-right:0;margin-right:0;padding-right:0}
+/* Hero carousel + floating card */
+.carousel{position:relative}
+.carousel-viewport{position:relative;overflow:hidden;border-radius:var(--radius);aspect-ratio:4/3.9;background:var(--alt)}
+@media(min-width:900px){.carousel-viewport{aspect-ratio:4/4.5}}
+.carousel-slide{position:absolute;inset:0;opacity:0;transition:opacity .7s ease;pointer-events:none}
+.carousel-slide.on{opacity:1;pointer-events:auto}
+.carousel-slide img{width:100%;height:100%;object-fit:cover}
+.carousel-ui{display:flex;align-items:center;gap:16px;margin-top:16px}
+.carousel-count{font-family:var(--serif);font-size:17px;font-weight:600;letter-spacing:.08em}
+.carousel-count span{color:var(--muted);font-size:14px}
+.carousel-dots{display:flex;gap:6px;flex:1}
+.carousel-dots button{height:22px;flex:0 0 34px;border:0;background:transparent;cursor:pointer;position:relative;padding:0}
+.carousel-dots button::before{content:"";position:absolute;left:0;right:0;top:10px;height:2px;background:var(--line)}
+.carousel-dots button.on::before{background:var(--accent)}
+.carousel-arrows{display:flex;gap:8px}
+.carousel-arrows button{width:44px;height:44px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:17px;cursor:pointer;font-family:inherit}
+.carousel-arrows button:hover{border-color:var(--ink)}
+.float-card{position:absolute;left:-14px;bottom:64px;background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--accent);padding:18px 22px;max-width:min(320px,82%);box-shadow:0 18px 40px rgba(18,19,23,.12)}
+.float-card b{display:block;font-family:var(--serif);font-size:18px;font-weight:600;line-height:1.4}
+.float-card span{display:block;color:var(--muted);font-size:13px;margin-top:5px}
+@media(max-width:899px){.float-card{left:14px;bottom:70px}}
+.hero-cap{font-size:13px;color:var(--muted);margin-top:12px}
+/* Dark fabrication panel */
+.fab{background:var(--panel);color:var(--panel-ink);border-radius:var(--radius);padding:40px 28px}
+@media(min-width:900px){.fab{padding:56px 60px}}
+.fab h2{color:var(--panel-ink)}
+.fab .en{color:#8f97ff}.fab .en::after{background:#8f97ff}
+.fab p{color:var(--panel-muted);margin-top:16px;max-width:680px;font-size:16px}
+.fab-flow{display:flex;flex-wrap:wrap;gap:8px;margin-top:32px;align-items:center}
+.fab-flow span{border:1px solid rgba(242,243,247,.32);border-radius:8px;padding:9px 16px;font-size:14.5px;font-weight:600}
+.fab-flow span.hand{background:var(--panel-ink);color:var(--panel);border-color:var(--panel-ink)}
+.fab-flow i{font-style:normal;color:#8f97ff}
+.fab-note{font-size:13.5px;color:#8f8c83;margin-top:18px}
+/* Case / work */
+.case-grid{display:grid;gap:20px;margin-top:44px}
+@media(min-width:900px){.case-grid{grid-template-columns:1.15fr .85fr}}
+.case-main{border-radius:var(--radius);overflow:hidden;background:var(--surface);border:1px solid var(--line)}
+.case-main img{width:100%;aspect-ratio:4/4.2;object-fit:cover;object-position:top}
+@media(min-width:900px){.case-main img{aspect-ratio:auto;height:620px}}
+.case-body{padding:30px}
+.case-body h3{font-family:var(--serif);font-size:23px;font-weight:600}
+.case-body p{color:var(--muted);margin-top:10px;font-size:15.5px}
+.spec{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+.spec div{border-top:2px solid var(--accent);padding-top:12px}
+.spec b{display:block;font-family:var(--serif);font-size:29px;font-weight:600;line-height:1.15}
+.spec span{font-size:12.5px;color:var(--muted);font-weight:600}
+.case-side{display:grid;gap:20px}
+.case-side figure{border-radius:var(--radius);overflow:hidden;position:relative;border:1px solid var(--line);background:var(--surface)}
+.case-side img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3.1}
+.case-side figcaption{position:absolute;left:14px;bottom:14px;background:rgba(18,19,23,.82);color:#f4f2ec;font-size:12.5px;font-weight:600;letter-spacing:.03em;padding:7px 13px;border-radius:6px}
+.strip{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:20px}
+@media(min-width:900px){.strip{grid-template-columns:repeat(4,1fr)}}
+.strip figure{border-radius:var(--radius);overflow:hidden;position:relative}
+.strip img{width:100%;aspect-ratio:3/3.8;object-fit:cover}
+.strip figcaption{position:absolute;inset:auto 0 0 0;padding:30px 16px 14px;color:#fff;font-weight:600;font-size:14.5px;background:linear-gradient(180deg,transparent,rgba(12,12,14,.82))}
+.strip figcaption small{display:block;font-weight:500;font-size:12.5px;opacity:.85}
+.alt{background:var(--alt);border-block:1px solid var(--line)}
+/* Services */
+.svc{display:grid;gap:16px;margin-top:44px}
+@media(min-width:900px){.svc{grid-template-columns:repeat(2,1fr)}.svc .wide{grid-column:1/-1}}
+.svc article{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:32px}
+.svc .wide{background:var(--panel);color:var(--panel-ink);border-color:var(--panel)}
+.svc .wide p{color:var(--panel-muted)}
+.svc h3{font-family:var(--serif);font-size:22px;font-weight:600}
+.svc h3 small{display:block;font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);margin-bottom:10px;font-weight:700}
+.svc .wide h3 small{color:#8f97ff}
+.svc p{color:var(--muted);font-size:15px;margin-top:10px}
+.svc .tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:20px}
+.svc .tags span{font-size:12.5px;font-weight:600;border:1px solid rgba(242,243,247,.35);border-radius:6px;padding:5px 12px;color:var(--panel-ink)}
+/* Shop */
+.shop{display:grid;gap:18px;margin-top:44px}
+@media(min-width:900px){.shop{grid-template-columns:repeat(3,1fr)}}
+.product{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
+.product img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.product .body{padding:26px;display:flex;flex-direction:column;flex:1}
+.product .badge{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);border-radius:6px;padding:4px 10px;margin-bottom:14px}
+.product h3{font-family:var(--serif);font-size:20px;font-weight:600;line-height:1.4}
+.product p{color:var(--muted);font-size:14.5px;margin-top:9px;flex:1}
+.product .price{font-family:var(--serif);font-size:25px;font-weight:600;margin-top:20px}
+.product .price small{font-family:var(--sans);font-size:13px;color:var(--muted);font-weight:600}
+.product .btn{margin-top:16px;min-height:48px;font-size:15px}
+/* Process */
+.steps{margin-top:44px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:18px;padding:24px 0;border-top:1px solid var(--line)}
+.step:last-child{border-bottom:1px solid var(--line)}
+.step .n{font-family:var(--serif);font-size:26px;font-weight:600;color:var(--muted);line-height:1.2}
+.step.hand .n{color:var(--accent)}
+.step h3{font-family:var(--serif);font-size:19px;font-weight:600}
+.step p{color:var(--muted);font-size:15px;margin-top:5px;max-width:620px}
+.step .when{font-family:var(--sans);font-size:13px;font-weight:600;color:var(--accent)}
+/* Pricing */
+.price-grid{display:grid;gap:18px;margin-top:48px}
+@media(min-width:900px){.price-grid{grid-template-columns:1fr 1fr}}
+.tier{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:36px;position:relative}
+.tier.hot{border-color:var(--ink);border-top:3px solid var(--accent)}
+.tier .badge{position:absolute;top:-13px;left:30px;background:var(--accent);color:#fff;font-size:11.5px;font-weight:700;letter-spacing:.1em;padding:5px 13px;border-radius:6px}
+.tier h3{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--accent)}
+.tier .amount{font-family:var(--serif);font-size:42px;font-weight:600;letter-spacing:-.01em;margin:14px 0 4px;line-height:1.15}
+.tier .amount small{font-family:var(--sans);font-size:14.5px;font-weight:600;color:var(--muted)}
+.tier ul{list-style:none;margin-top:22px;display:grid;gap:12px;font-size:15px}
+.tier li{padding-left:28px;position:relative}
+.tier li::before{content:"";position:absolute;left:2px;top:10px;width:9px;height:5px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
+.price-note{margin-top:20px;color:var(--muted);font-size:14.5px;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:var(--radius);padding:18px 22px;background:var(--surface)}
+/* Quote funnel */
+.funnel{background:var(--panel);color:var(--panel-ink);border-radius:var(--radius);padding:40px 28px}
+@media(min-width:900px){.funnel{padding:60px}}
+.funnel h2{color:var(--panel-ink)}
+.funnel .en{color:#8f97ff}.funnel .en::after{background:#8f97ff}
+.funnel .lead{color:var(--panel-muted)}
+.f-grid{display:grid;gap:36px;margin-top:40px}
+@media(min-width:900px){.f-grid{grid-template-columns:1fr 1fr}}
+.field{margin-bottom:22px}
+.field label{display:block;font-weight:600;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--panel-muted);margin-bottom:11px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{min-height:46px;padding:11px 18px;border-radius:8px;border:1px solid rgba(242,243,247,.38);background:transparent;color:var(--panel-ink);font-family:inherit;font-size:15px;font-weight:600;cursor:pointer;transition:background .15s ease,color .15s ease}
+.chips button:hover{border-color:var(--panel-ink)}
+.chips button.on{background:var(--panel-ink);color:var(--panel);border-color:var(--panel-ink)}
+.field input{width:100%;min-height:52px;border-radius:8px;border:1px solid rgba(242,243,247,.32);background:rgba(242,243,247,.06);color:#fff;padding:13px 16px;font-family:inherit;font-size:16px}
+.field input::placeholder{color:#8f8c83}
+.field input[type=date]{color-scheme:dark}
+.qty{display:flex;align-items:center;gap:18px}
+.qty button{width:48px;height:48px;border-radius:8px;border:1px solid rgba(242,243,247,.38);background:transparent;color:var(--panel-ink);font-size:22px;cursor:pointer;font-family:inherit}
+.qty button:hover{border-color:var(--panel-ink)}
+.qty b{font-family:var(--serif);font-size:27px;font-weight:600;min-width:60px;text-align:center}
+.estimate{border:1px solid rgba(242,243,247,.22);border-top:3px solid #8f97ff;border-radius:var(--radius);padding:26px}
+.estimate .lbl{font-size:11.5px;font-weight:700;letter-spacing:.22em;color:#8f97ff}
+.estimate .big{font-family:var(--serif);font-size:clamp(32px,6vw,42px);font-weight:600;letter-spacing:-.01em;margin:8px 0;line-height:1.15}
+.estimate p{color:var(--panel-muted);font-size:14px}
+.msg{background:#1b1c20;border:1px solid rgba(242,243,247,.16);border-radius:8px;padding:20px;font-size:14.5px;white-space:pre-wrap;line-height:1.75;color:#ece9e1;margin-top:20px;min-height:150px}
+.f-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px;align-items:center}
+.btn-white{background:var(--panel-ink);color:var(--panel)}
+.btn-white:hover{background:#8f97ff;color:#121317}
+.btn-line{background:transparent;border-color:rgba(242,243,247,.45);color:var(--panel-ink)}
+.btn-line:hover{border-color:var(--panel-ink);color:#fff}
+.copied{font-size:14px;font-weight:700;color:#8fd6a8;display:none}
+.pdf-note{margin-top:24px;font-size:14.5px;color:var(--panel-muted)}
+.pdf-note a{color:#fff;font-weight:700}
+/* FAQ / checklist */
+.faq{margin-top:40px;border-top:1px solid var(--line)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;padding:22px 4px;font-family:var(--serif);font-weight:600;font-size:18px;display:flex;justify-content:space-between;gap:16px;align-items:center;min-height:56px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:var(--sans);font-size:24px;font-weight:300;color:var(--accent);flex:none}
+.faq details[open] summary::after{content:"–"}
+.faq .a{padding:0 4px 24px;color:var(--muted);font-size:15.5px;max-width:720px}
+.check{display:grid;gap:16px;margin-top:44px}
+@media(min-width:900px){.check{grid-template-columns:repeat(4,1fr)}}
+.check div{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--ink);border-radius:var(--radius);padding:24px}
+.check b{display:block;font-family:var(--serif);font-size:18px;font-weight:600}
+.check b i{display:block;font-style:normal;font-size:15px;color:var(--accent);margin-bottom:10px;letter-spacing:.1em}
+.check p{color:var(--muted);font-size:14px;margin-top:8px}
+footer{padding:56px 0 44px;border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer .brand{font-family:var(--serif);font-size:29px;font-weight:600;letter-spacing:.01em;text-transform:none;color:var(--ink);margin-bottom:12px}
+footer a{color:var(--accent);font-weight:700;text-decoration:none;display:inline-block;padding:8px 0;min-height:36px;margin-right:20px}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:color-mix(in srgb,var(--bg) 95%,transparent);backdrop-filter:blur(10px);border-top:1px solid var(--line);box-shadow:0 -3px 0 -2px var(--ink);padding:10px 16px calc(10px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+.sticky .inner{max-width:1120px;margin:0 auto;display:flex;gap:14px;align-items:center}
+.sticky .txt{flex:1;min-width:0}
+.sticky .txt b{display:block;font-family:var(--serif);font-size:16.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sticky .txt span{font-size:12.5px;color:var(--muted)}
+.sticky .btn{min-height:50px;padding:12px 24px;flex:none}
+@media(max-width:560px){.logo{font-size:24px}.logo small{letter-spacing:.24em}.sticky .txt span{display:none}section{padding:64px 0}.wrap{padding:0 20px}.topbar .inner{padding:14px 20px 12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.carousel-slide{transition:none}.btn,.chips button{transition:none}}
+
+/* STORD benchmark: modern grotesque sans, strict grid, blue accent, mid radius */
+:root{--alt:#f5f6f8;--ink:#101114;--muted:#5b5e66;--line:#e4e6eb;--panel:#0d0f1a;--panel-ink:#f2f3f7;--panel-muted:#a7abb8;--accent:#2b34e8;--accent-soft:#e8eaff;--radius:12px;--serif:"Inter","Pretendard Variable",Pretendard,-apple-system,"Apple SD Gothic Neo","Malgun Gothic",sans-serif}
+body{letter-spacing:-.01em}
+h2{font-weight:760;letter-spacing:-.035em;line-height:1.2}
+.lead{font-size:16px;line-height:1.7}
+.en{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11px;letter-spacing:.18em}
+.topbar{box-shadow:none}
+.logo{font-weight:800;letter-spacing:-.03em}
+.logo em{font-style:normal;color:var(--accent)}
+.logo small{letter-spacing:.26em}
+.topnav{letter-spacing:.02em;text-transform:none;font-size:14px}
+.toggles button{border-radius:8px}
+.hero h1{font-weight:780;letter-spacing:-.04em;line-height:1.16}
+.hero p{font-size:16.5px;line-height:1.72}
+.brand{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;letter-spacing:.2em}
+.brand small{font-family:var(--sans);letter-spacing:-.01em}
+.btn{border-radius:8px;font-weight:650;letter-spacing:-.01em}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#1f27c4;color:#fff}
+.btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+/* hero facts: equal grid cells, symmetrical on phone */
+.hero-facts{display:grid;grid-template-columns:1fr 1fr;padding-top:0;margin-top:36px}
+.hero-facts span{border-right:0;margin:0;padding:13px 14px 13px 0;border-bottom:1px solid var(--line);display:flex;align-items:center}
+.hero-facts span:nth-child(odd){border-right:1px solid var(--line);padding-right:14px}
+.hero-facts span:nth-child(even){padding-left:14px}
+.hero-facts span:last-child{grid-column:1/-1;border-right:0;padding-left:0}
+/* carousel controls: count / dots / arrows on one strict axis */
+.carousel-ui{display:grid;grid-template-columns:64px 1fr auto;align-items:center;gap:12px}
+.carousel-count{font-weight:700;letter-spacing:.02em;font-variant-numeric:tabular-nums}
+.carousel-dots{justify-content:center}
+.carousel-arrows button{border-radius:8px}
+.float-card{border-top:0;border-radius:12px;box-shadow:0 16px 40px rgba(13,15,26,.14)}
+.float-card b{font-weight:750;letter-spacing:-.02em}
+/* fabrication flow: equal cells instead of wrapping arrows */
+.fab,.funnel{border-radius:16px}
+.fab-flow{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.fab-flow i{display:none}
+.fab-flow span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:52px;border-radius:8px;padding:10px 12px}
+.fab-flow span:last-child{grid-column:1/-1}
+@media(min-width:900px){.fab-flow{grid-template-columns:repeat(7,1fr)}.fab-flow span:last-child{grid-column:auto}}
+.case-body h3,.svc h3,.product h3,.step h3,.check b{font-weight:720;letter-spacing:-.025em}
+.spec b{font-weight:800;letter-spacing:-.03em}
+.case-side figcaption{border-radius:6px}
+.svc .tags span,.product .badge,.tier .badge{border-radius:6px}
+.product .price{font-weight:780;letter-spacing:-.03em}
+.step{grid-template-columns:44px 1fr;gap:16px;align-items:start}
+.step .n{font-weight:800;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.tier .amount{font-weight:800;letter-spacing:-.035em}
+.tier li{padding-left:30px;line-height:1.55}
+.tier li::before{left:3px;top:11px}
+.price-note{border-left:1px solid var(--line)}
+/* funnel controls: equal-width grids */
+.field label{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11.5px;letter-spacing:.16em}
+.chips{display:grid;gap:8px}
+#gradeChips{grid-template-columns:1fr 1fr}
+#sizeChips{grid-template-columns:repeat(4,1fr)}
+.chips button{border-radius:8px;padding:11px 8px;text-align:center}
+.field input{border-radius:8px}
+.qty{display:grid;grid-template-columns:48px 88px 48px;gap:12px;justify-content:start;align-items:center}
+.qty button{border-radius:8px}
+.qty b{font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;min-width:0}
+.estimate{border-top:1px solid rgba(242,243,247,.22)}
+.estimate .lbl{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;letter-spacing:.16em}
+.estimate .big{font-weight:800;letter-spacing:-.035em}
+.msg{border-radius:8px}
+.f-actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.f-actions .btn{width:100%;padding-left:12px;padding-right:12px}
+#copyBtn{grid-column:1/-1}
+.copied{grid-column:1/-1}
+.faq summary{font-weight:700;letter-spacing:-.025em}
+.check div{border-top:1px solid var(--line)}
+.check b i{font-variant-numeric:tabular-nums}
+footer .brand{font-weight:800;letter-spacing:-.03em}
+.sticky{box-shadow:none}
+.sticky .txt b{font-weight:720;letter-spacing:-.02em}
+@media(max-width:899px){
+  .hero{padding:48px 0 64px}
+  .hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .hero-cta .btn{padding-left:10px;padding-right:10px}
+  .float-card{left:16px;right:16px;max-width:none}
+  #sizeChips{grid-template-columns:repeat(2,1fr)}
+  .fab,.funnel{padding:34px 22px}
+  .svc article{padding:26px}
+  .tier{padding:30px 26px}
+  .case-body{padding:26px}
+  .product .body{padding:24px}
+  section{padding:68px 0}
+}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--accent:#8f97ff}}
+:root[data-theme=dark]{--accent:#8f97ff}
+
+/* Materials & advantage */
+.adv-grid{display:grid;gap:16px;margin-top:44px}
+@media(min-width:900px){.adv-grid{grid-template-columns:repeat(4,1fr)}}
+.adv-grid article{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:26px}
+.adv-grid .num{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11.5px;font-weight:700;letter-spacing:.16em;color:var(--accent)}
+.adv-grid h3{font-size:19px;font-weight:720;letter-spacing:-.025em;margin-top:12px;line-height:1.4}
+.adv-grid p{color:var(--muted);font-size:14.5px;margin-top:9px}
+.compare{display:grid;gap:16px;margin-top:16px}
+@media(min-width:900px){.compare{grid-template-columns:1fr 1fr}}
+.compare>div{border:1px solid var(--line);border-radius:12px;padding:28px;background:var(--surface)}
+.compare>.paros{background:var(--panel);color:var(--panel-ink);border-color:var(--panel)}
+.compare h3{font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.compare>.paros h3{color:#8f97ff}
+.compare ul{list-style:none;margin-top:18px;display:grid;gap:13px;font-size:15px;line-height:1.6}
+.compare li{padding-left:26px;position:relative;color:var(--muted)}
+.compare>.paros li{color:var(--panel-ink)}
+.compare li::before{content:"—";position:absolute;left:0;color:var(--muted)}
+.compare>.paros li::before{content:"";left:2px;top:10px;width:9px;height:5px;border-left:2px solid #8f97ff;border-bottom:2px solid #8f97ff;transform:rotate(-45deg)}
+.mat-grid{display:grid;gap:16px;margin-top:16px}
+@media(min-width:900px){.mat-grid{grid-template-columns:repeat(3,1fr)}}
+.mat-grid article{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:28px}
+.mat-grid .mat{font-size:26px;font-weight:800;letter-spacing:-.03em}
+.mat-grid .mat small{display:block;font-size:13.5px;font-weight:600;color:var(--accent);letter-spacing:-.01em;margin-top:5px;line-height:1.5}
+.mat-grid dl{margin-top:20px;display:grid;gap:12px;font-size:14.5px}
+.mat-grid dt{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.mat-grid dd{color:var(--ink);margin-top:2px;line-height:1.6}
+.mat-note{margin-top:16px;color:var(--muted);font-size:14.5px;border:1px solid var(--line);border-radius:12px;padding:18px 22px;background:var(--surface)}
+.proc-fig{margin-top:40px;border-radius:12px;overflow:hidden;position:relative;border:1px solid var(--line)}
+.proc-fig img{width:100%;height:440px;object-fit:cover;object-position:50% 38%}
+@media(max-width:899px){.proc-fig img{height:340px}}
+.proc-fig figcaption{position:absolute;left:14px;bottom:14px;background:rgba(18,19,23,.82);color:#f4f2ec;font-size:12.5px;font-weight:600;padding:7px 13px;border-radius:6px}
+
+/* Photo review pass: no overlay covers the product; captions sit below photos */
+.carousel-viewport{aspect-ratio:4/4.65}
+@media(min-width:900px){.carousel-viewport{aspect-ratio:4/4.85}}
+.float-card{position:static;left:auto;bottom:auto;max-width:none;margin-top:14px;padding:16px 20px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 18px;box-shadow:none}
+.float-card b{font-size:17.5px}
+.float-card span{margin-top:0;font-size:13.5px}
+@media(max-width:899px){.float-card{left:auto;right:auto}}
+.case-main img{object-position:50% 16%}
+@media(min-width:900px){.case-main img{height:660px}}
+.case-side figure{display:flex;flex-direction:column}
+.case-side img{aspect-ratio:4/4;height:auto}
+@media(min-width:900px){.case-side img{aspect-ratio:4/3.7}}
+.case-side figcaption{position:static;background:transparent;color:var(--muted);padding:12px 16px 14px;border-radius:0}
+.strip figure{display:flex;flex-direction:column;border:1px solid var(--line);background:var(--surface)}
+.strip img{aspect-ratio:3/3.3}
+.strip figcaption{position:static;padding:14px 16px 16px;color:var(--ink);background:none}
+.strip figcaption small{color:var(--muted);opacity:1;margin-top:2px}
+.proc-fig{display:flex;flex-direction:column;background:var(--surface)}
+.proc-fig img{object-position:60% 40%}
+.proc-fig figcaption{position:static;background:transparent;color:var(--muted);padding:12px 16px 14px;border-radius:0}
+.product img{aspect-ratio:4/3.15}
+.sample-note{margin-top:22px;border:1px solid rgba(242,243,247,.22);border-radius:12px;padding:18px 20px;color:var(--panel-muted);font-size:14.5px;line-height:1.7}
+.sample-note b{color:var(--panel-ink)}
+@media(max-width:560px){.en{letter-spacing:.12em;font-size:10.5px}.en::after{width:28px}}
+.tier .badge{background:var(--ink);color:var(--bg)}
+.en{font-family:var(--sans);letter-spacing:.16em}
+
+/* Stacked wordmark (no.4): PAROS bold ink / STUDIO blue, edges flush */
+.logo{display:flex;flex-direction:column;width:122px;flex:none;font-family:"Inter","Pretendard Variable",Pretendard,sans-serif}
+.wm-line{display:flex;justify-content:space-between;letter-spacing:0;text-transform:uppercase;line-height:1}
+.wm-paros{font-size:23px;font-weight:800;color:var(--ink)}
+.wm-studio{font-size:13.5px;font-weight:700;color:var(--accent);margin-top:6px}
+footer .brand.wordmark{display:flex;flex-direction:column;width:140px;font-family:"Inter","Pretendard Variable",Pretendard,sans-serif;letter-spacing:0;text-transform:none;margin-bottom:18px}
+footer .wordmark .wm-paros{font-size:27px}
+footer .wordmark .wm-studio{font-size:15.5px;margin-top:7px}
+@media(max-width:560px){.logo{width:108px}.wm-paros{font-size:20px}.wm-studio{font-size:12px;margin-top:5px}}
+</style>
 </head>
 <body>
-
-<header class="top">
-  <a class="brand" href="#home" aria-label="Paros Studio">
-    <img src="images/logo.svg" alt="" width="34" height="34">
-    <span>Paros Studio</span>
-  </a>
-  <nav class="nav" aria-label="Main">
-    <a href="#shop" data-track="nav_shop" data-i18n="nav.shop"></a>
-    <a href="#custom" data-track="nav_custom" data-i18n="nav.custom"></a>
-    <a href="#process" data-track="nav_process" data-i18n="nav.process"></a>
-    <a href="#faq" data-track="nav_faq" data-i18n="nav.faq"></a>
-    <a href="#brief" class="nav-cta" data-track="nav_request" data-i18n="nav.request"></a>
-  </nav>
-  <div class="lang" role="group" aria-label="Language">
-    <button type="button" data-lang="ko">한국어</button>
-    <button type="button" data-lang="en">EN</button>
+<div class="topbar">
+  <div class="inner">
+    <a class="logo" href="#top" aria-label="Paros Studio"><span class="wm-line wm-paros" aria-hidden="true"><span>P</span><span>A</span><span>R</span><span>O</span><span>S</span></span><span class="wm-line wm-studio" aria-hidden="true"><span>S</span><span>T</span><span>U</span><span>D</span><span>I</span><span>O</span></span></a>
+    <nav class="topnav">
+      <a href="#work" data-track="nav_work" data-i18n="navWork">작업</a>
+      <a href="#services" data-track="nav_services" data-i18n="navSvc">서비스</a>
+      <a href="#shop" data-track="nav_shop" data-i18n="navShop">작품</a>
+      <a href="#pricing" data-track="nav_pricing" data-i18n="navPrice">가격</a>
+      <a href="#faq" data-track="nav_faq">FAQ</a>
+    </nav>
+    <div class="toggles">
+      <button type="button" id="langBtn" aria-label="Language">EN</button>
+      <button type="button" id="themeBtn" aria-label="Theme">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+    </div>
+  </div>
+</div>
+<header class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="brand">PAROS STUDIO<small data-i18n="brandSub">서울 · 디스플레이 오브제 제작 스튜디오</small></div>
+      <h1 data-i18n="heroH1">3D 프린팅이 아니라,<br><span class="hl">완성된 오브제</span>를 만듭니다</h1>
+      <p data-i18n="heroP">팝업·매장용 대형 디스플레이 오브제부터 시딩 패키지, 목업, 조형물까지. 설계와 출력은 시작일 뿐입니다 — 조립, 퍼티·샌딩, 프라이머·도장, 양각 레터링, 바니쉬와 검수까지 손으로 마감해, 출력물 티가 나지 않는 완성품을 납품합니다.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#inquiry" data-track="hero_quote" data-i18n="ctaQuote">제작 문의하기</a>
+        <a class="btn btn-ghost" href="#pricing" data-track="hero_pricing" data-i18n="ctaPrice">가격 먼저 보기</a>
+      </div>
+      <div class="hero-facts">
+        <span data-i18n="fact1">대형 디스플레이 오브제</span>
+        <span data-i18n="fact2">양각 레터링</span>
+        <span data-i18n="fact3">지정 색상 도장</span>
+        <span data-i18n="fact4">단품 2–3주</span>
+        <span data-i18n="fact5">1개부터 · NDA 가능</span>
+      </div>
+    </div>
+    <div>
+      <div class="carousel" id="heroCarousel">
+        <div class="carousel-viewport">
+          <div class="carousel-slide on"><img src="images/offlow-tree.jpg" alt="크리스마스트리 아래 줄지어 놓인 레드·민트·핑크 OFFLOW 대형 디스플레이 오브제 아홉 개" style="object-position:50% 78%"></div>
+          <div class="carousel-slide"><img src="images/toner-booth.jpg" alt="팝업 부스 테이블 위에 실물 제품과 함께 설치된 대형 화장품 용기 디스플레이 오브제" loading="lazy" style="object-position:42% 30%"></div>
+          <div class="carousel-slide"><img src="images/offlow-shelf.jpg" alt="매장 선반 두 칸에 설치된 레드·민트 OFFLOW 대형 디스플레이 오브제와 실물 제품" loading="lazy" style="object-position:50% 52%"></div>
+          <div class="carousel-slide"><img src="images/toner-closeup.jpg" alt="양각 레터링이 적용된 파란색 대형 화장품 용기 오브제 클로즈업" loading="lazy" style="object-position:50% 30%"></div>
+        </div>
+        <div class="float-card"><b data-i18n="floatT">설계 · 출력 · 마감 · 도장</b><span data-i18n="floatS">한 곳에서 완성해 납품합니다</span></div>
+        <div class="carousel-ui">
+          <div class="carousel-count"><span id="carouselNow">01</span> <span>/ 04</span></div>
+          <div class="carousel-dots" id="carouselDots"></div>
+          <div class="carousel-arrows">
+            <button type="button" id="carouselPrev" aria-label="이전 사진">←</button>
+            <button type="button" id="carouselNext" aria-label="다음 사진">→</button>
+          </div>
+        </div>
+      </div>
+      <p class="hero-cap" data-i18n="heroCap">실제 현장에 설치·납품된 디스플레이 오브제</p>
+    </div>
   </div>
 </header>
-
-<main id="home">
-
-  <section class="hero">
-    <div class="hero-text">
-      <p class="eyebrow" data-i18n="hero.eyebrow"></p>
-      <h1 data-i18n="hero.title"></h1>
-      <p class="lead" data-i18n="hero.lead"></p>
-      <div class="actions">
-        <a class="btn primary" href="#shop" data-track="hero_shop" data-ab="hero-cta" data-i18n="hero.cta1"></a>
-        <a class="btn" href="#brief" data-track="hero_custom" data-i18n="hero.cta2"></a>
+<main>
+<section style="padding-top:8px">
+  <div class="wrap">
+    <div class="fab">
+      <p class="en" >Fabrication, not just printing</p>
+      <h2 data-i18n="fabH">출력은 공정의 시작일 뿐,<br>완성도는 마감에서 결정됩니다</h2>
+      <p data-i18n="fabP">출력 대행은 파일을 받아 뽑아주는 일입니다. 저희는 다릅니다. 형태를 설계하고, 나누어 출력해 조립하고, 이음선과 출력 결을 퍼티와 샌딩으로 지우고, 프라이머부터 지정 색상 도장, 곡면 위 양각 레터링, 바니쉬와 최종 검수까지 — 매장에 그대로 세울 수 있는 오브제로 완성합니다.</p>
+      <div class="fab-flow" id="fabFlow">
+        <span data-i18n="fl1">설계</span><i>→</i><span data-i18n="fl2">출력</span><i>→</i><span class="hand" data-i18n="fl3">조립</span><i>→</i><span class="hand" data-i18n="fl4">퍼티 · 샌딩</span><i>→</i><span class="hand" data-i18n="fl5">프라이머 · 도장</span><i>→</i><span class="hand" data-i18n="fl6">레터링</span><i>→</i><span class="hand" data-i18n="fl7">바니쉬 · 검수</span>
       </div>
-      <p class="note" data-i18n="hero.note"></p>
+      <p class="fab-note" data-i18n="fabNote">흰색 단계가 손으로 하는 후가공·마감 공정입니다. 전체 작업 시간의 대부분이 여기서 나옵니다.</p>
     </div>
-    <div class="hero-art" aria-hidden="true">
-      <div class="nozzle"></div>
-      <div class="stack"></div>
+  </div>
+</section>
+<section id="work" style="padding-top:8px">
+  <div class="wrap">
+    <p class="en">Featured Work</p>
+    <h2 data-i18n="workH">실제 제품을 크게,<br>사진이 아니라 실물로</h2>
+    <p class="lead" data-i18n="workLead">아래는 화장품 용기를 500%로 확대 재현한 사례입니다. 확대는 방법 중 하나일 뿐 — 크기, 형태, 비율은 행사와 공간에 맞춰 자유롭게 정합니다. 실물을 받아 비율과 색상을 맞추고, 분할 출력한 파츠를 조립·퍼티·샌딩해 이음선이 보이지 않게 마감했습니다.</p>
+    <div class="case-grid">
+      <article class="case-main">
+        <img src="images/toner-closeup.jpg" alt="양각 레터링이 적용된 파란색 대형 화장품 용기 오브제 클로즈업">
+        <div class="case-body">
+          <h3>GLEAMY MILK TONER — <span data-i18n="caseT">디스플레이 오브제</span></h3>
+          <p data-i18n="caseP">팝업·매장 전시용으로 제작해 현장 부스에 설치한 사례입니다. 글자는 인쇄가 아니라 양각으로 세우고 마스킹해 도색했습니다. 곡면 위 글자까지 실물 패키지의 인상을 그대로 옮기는 것이 핵심 공정입니다.</p>
+          <div class="spec">
+            <div><b>500%</b><span data-i18n="spec1">이 사례의 배율</span></div>
+            <div><b>55cm</b><span data-i18n="spec2">높이</span></div>
+            <div><b data-i18n="spec3b">양각</b><span data-i18n="spec3">레터링 방식</span></div>
+          </div>
+        </div>
+      </article>
+      <div class="case-side">
+        <figure><img src="images/offlow-pink.jpg" alt="핑크 OFFLOW 대형 디스플레이 오브제 세 개와 그 앞의 실물 제품" loading="lazy" style="object-position:50% 52%"><figcaption data-i18n="cap1">실물 vs 디스플레이 크기 비교</figcaption></figure>
+        <figure><img src="images/finish-before-after.jpg" alt="퍼티로 이음선을 메운 출력 직후 상단면과 도장·레터링까지 완성된 상단면 비교" loading="lazy"><figcaption data-i18n="cap2">출력 직후 → 마감 완성</figcaption></figure>
+      </div>
     </div>
-  </section>
-
-  <section id="shop" class="section">
-    <div class="section-head">
-      <h2 data-i18n="shop.title"></h2>
-      <p data-i18n="shop.lead"></p>
+    <div class="strip">
+      <figure><img src="images/stencil-cutting.jpg" alt="마스킹 스텐실 필름을 직접 커팅하는 장비" loading="lazy" style="object-position:50% 18%"><figcaption><span data-i18n="st1">스텐실 직접 커팅</span><small data-i18n="st1s">레터링 마스킹 필름 제작</small></figcaption></figure>
+      <figure><img src="images/lettering-handwork.jpg" alt="양각 글자를 손으로 다듬는 작업 장면" loading="lazy" style="object-position:50% 26%"><figcaption><span data-i18n="st2">글자 하나하나 손작업</span><small data-i18n="st2s">마스킹 후 에어브러시 도색</small></figcaption></figure>
+      <figure><img src="images/film-peel.jpg" alt="도색 후 마스킹 필름을 떼어내며 양각 글자가 드러나는 순간" loading="lazy" style="object-position:50% 30%"><figcaption><span data-i18n="st3">필름 떼는 순간</span><small data-i18n="st3s">인쇄가 아닌 도색 레터링</small></figcaption></figure>
+      <figure><img src="images/offlow-box.jpg" alt="상자에 담긴 레드·민트 OFFLOW 디스플레이 오브제 여섯 개" loading="lazy" style="object-position:50% 40%"><figcaption><span data-i18n="st4">수량 제작도 동일 마감</span><small data-i18n="st4s">브랜드 컬러별 납품 사례</small></figcaption></figure>
     </div>
-    <div class="filters" id="filters"></div>
-    <div class="grid" id="grid"></div>
-  </section>
-
-  <section id="custom" class="section band">
-    <div class="section-head">
-      <h2 data-i18n="custom.title"></h2>
-      <p data-i18n="custom.lead"></p>
+  </div>
+</section>
+<section id="why">
+  <div class="wrap">
+    <p class="en">Materials &amp; Advantage</p>
+    <h2 data-i18n="whyH">목업이 아니라, 브랜드가<br>그대로 서 있는 오브제</h2>
+    <p class="lead" data-i18n="whyLead">디스플레이 오브제는 사진에 찍히고, 손님이 가까이서 보는 자리입니다. 멀리서만 그럴듯한 목업으로는 부족합니다. 복잡한 형상을 그대로 재현하고, 브랜드 컬러를 맞춰 도장하고, 표면을 매끈하게 마감해 프리미엄한 인상을 그대로 전달합니다.</p>
+    <div class="adv-grid">
+      <article><div class="num">01</div><h3 data-i18n="adv1t">복잡한 형상 그대로</h3><p data-i18n="adv1p">매듭, 고리, 언더컷처럼 목재 가공이나 필름으로는 만들기 어려운 곡면과 구조를 제품 형태 그대로 재현합니다.</p></article>
+      <article><div class="num">02</div><h3 data-i18n="adv2t">브랜드 컬러 매칭</h3><p data-i18n="adv2p">팬톤 등 지정 색상을 기준으로 조색하고 실물 옆에서 대조합니다. 인쇄 필름의 색 어긋남 없이 도장으로 맞춥니다.</p></article>
+      <article><div class="num">03</div><h3 data-i18n="adv3t">매끈한 표면 마감</h3><p data-i18n="adv3p">이음선과 출력 결을 퍼티·샌딩으로 지우고 프라이머부터 도장해, 가까이서 봐도 출력물 티가 나지 않습니다.</p></article>
+      <article><div class="num">04</div><h3 data-i18n="adv4t">양각 레터링</h3><p data-i18n="adv4p">로고를 스티커로 붙이지 않고 양각으로 세워 마스킹 도색합니다. 곡면 위 글자까지 실물 패키지의 인상을 옮깁니다.</p></article>
     </div>
-    <div class="features">
-      <div><h3 data-i18n="custom.f1.t"></h3><p data-i18n="custom.f1.d"></p></div>
-      <div><h3 data-i18n="custom.f2.t"></h3><p data-i18n="custom.f2.d"></p></div>
-      <div><h3 data-i18n="custom.f3.t"></h3><p data-i18n="custom.f3.d"></p></div>
+    <div class="compare">
+      <div><h3 data-i18n="cmpOldT">기존 목업 방식</h3>
+        <ul>
+          <li data-i18n="cmpOld1">목재 CNC 목업은 무거워 1m급이면 운송·설치가 부담되고, 곡면과 언더컷 표현에 한계가 있습니다.</li>
+          <li data-i18n="cmpOld2">스티커·필름 마감은 가장자리와 광택 차이, 곡면에서의 들뜸이 가까이서 티가 납니다.</li>
+          <li data-i18n="cmpOld3">인쇄된 색은 브랜드 컬러와 어긋나기 쉽고, 실물 옆에 놓으면 차이가 드러납니다.</li>
+        </ul></div>
+      <div class="paros"><h3>Paros Studio</h3>
+        <ul>
+          <li data-i18n="cmpNew1">가벼운 소재로 크게 만들어도 운송·설치가 수월하고, 매듭·고리 같은 복잡한 형상도 그대로 나옵니다.</li>
+          <li data-i18n="cmpNew2">도장과 양각 레터링으로 표면이 하나로 이어져, 사진에서도 실물에서도 프리미엄한 느낌이 유지됩니다.</li>
+          <li data-i18n="cmpNew3">실물과 대조하며 조색해 브랜드 컬러를 맞추고, 무광·유광 질감까지 제품에 맞춥니다.</li>
+        </ul></div>
     </div>
-    <a class="btn primary" href="#brief" data-track="custom_section_request" data-i18n="hero.cta2"></a>
-  </section>
-
-  <section id="process" class="section">
-    <div class="section-head"><h2 data-i18n="process.title"></h2></div>
-    <ol class="steps">
-      <li><span>01</span><h3 data-i18n="process.s1.t"></h3><p data-i18n="process.s1.d"></p></li>
-      <li><span>02</span><h3 data-i18n="process.s2.t"></h3><p data-i18n="process.s2.d"></p></li>
-      <li><span>03</span><h3 data-i18n="process.s3.t"></h3><p data-i18n="process.s3.d"></p></li>
-      <li><span>04</span><h3 data-i18n="process.s4.t"></h3><p data-i18n="process.s4.d"></p></li>
-    </ol>
-  </section>
-
-  <section id="brief" class="section band">
-    <div class="section-head">
-      <h2 data-i18n="brief.title"></h2>
-      <p data-i18n="brief.lead"></p>
+    <div class="mat-grid">
+      <article><div class="mat">PLA<small data-i18n="mat1s">(가볍고 표면 마감이 가장 매끈한 소재)</small></div>
+        <dl><div><dt data-i18n="matUse">추천 용도</dt><dd data-i18n="mat1u">실내 팝업·매장 디스플레이 오브제의 기본 소재</dd></div>
+        <div><dt data-i18n="matWhy">특징</dt><dd data-i18n="mat1w">가벼워 대형으로 만들어도 다루기 쉽고, 샌딩·도장 마감이 우수합니다.</dd></div></dl></article>
+      <article><div class="mat">PETG<small data-i18n="mat2s">(충격에 강해 오래 쓰는 소재)</small></div>
+        <dl><div><dt data-i18n="matUse2">추천 용도</dt><dd data-i18n="mat2u">운송이 잦거나 반복 설치·철거하는 오브제, 시딩 패키지</dd></div>
+        <div><dt data-i18n="matWhy2">특징</dt><dd data-i18n="mat2w">잘 깨지지 않아 이동과 보관 중 충격에 강하고 내구성이 좋습니다.</dd></div></dl></article>
+      <article><div class="mat">ABS<small data-i18n="mat3s">(강도와 내열성이 좋은 소재)</small></div>
+        <dl><div><dt data-i18n="matUse3">추천 용도</dt><dd data-i18n="mat3u">기기 하우징·케이스, 장기 설치 오브제</dd></div>
+        <div><dt data-i18n="matWhy3">특징</dt><dd data-i18n="mat3w">단단하고 열에 강해 형태를 오래 유지해야 하는 제작에 적합합니다.</dd></div></dl></article>
     </div>
-    <ol class="steps brief-steps">
-      <li><span>1</span><h3 data-i18n="brief.s1.t"></h3><p data-i18n="brief.s1.d"></p></li>
-      <li><span>2</span><h3 data-i18n="brief.s2.t"></h3><p data-i18n="brief.s2.d"></p></li>
-      <li><span>3</span><h3 data-i18n="brief.s3.t"></h3><p data-i18n="brief.s3.d"></p></li>
-    </ol>
-    <div class="actions">
-      <a class="btn primary" id="briefPdf" data-track="brief_download" data-i18n="brief.download"></a>
-      <a class="btn" id="briefEmail" data-track="brief_email" data-i18n="brief.email"></a>
-      <a class="btn" id="briefDm" data-track="brief_dm" target="_blank" rel="noopener" data-i18n="brief.dm"></a>
+    <p class="mat-note" data-i18n="matNote">소재 이름이 낯설어도 괜찮습니다. 무게, 내구성, 설치 기간과 운송 방식을 듣고 맞는 소재를 상담에서 정해 드립니다. 같은 디자인이라도 소재에 따라 견적이 달라질 수 있습니다.</p>
+  </div>
+</section>
+<section id="services" class="alt">
+  <div class="wrap">
+    <p class="en">Services</p>
+    <h2 data-i18n="svcH">앞문은 디스플레이,<br>안쪽은 무엇이든 만듭니다</h2>
+    <p class="lead" data-i18n="svcLead">대표 제품은 대형 디스플레이 오브제입니다. 그 외 시딩 패키지부터 하우징까지, 형태가 있는 것은 상담해 보세요. 3D 파일이 없어도 실물 샘플이나 사진만 있으면 시작할 수 있습니다.</p>
+    <div class="svc">
+      <article class="wide"><h3><small>Hero Product</small><span data-i18n="sv1t">대형 디스플레이 오브제</span></h3><p data-i18n="sv1p">팝업스토어, 매장, 전시 부스용 빅더미·목업. 화장품 용기처럼 곡면과 레터링이 있는 제품의 확대 재현에 강하고, 크기와 형태는 공간에 맞춰 자유롭게 설계합니다.</p><div class="tags"><span data-i18n="tag1">빅더미</span><span data-i18n="tag2">팝업스토어</span><span>VMD</span><span data-i18n="tag3">화장품 디스플레이</span></div></article>
+      <article><h3><small>Seeding Package</small><span data-i18n="sv2t">시딩 패키지</span></h3><p data-i18n="sv2p">제품을 담아 보내는 자석 개폐식 패키지. 인플루언서 시딩과 브랜드 선물용으로, 로고와 브랜드 컬러까지 맞춰 제작합니다.</p></article>
+      <article><h3><small>Mockup</small><span data-i18n="sv3t">제품 목업</span></h3><p data-i18n="sv3p">출시 전 제품의 실물 크기·확대 목업. 품평, 촬영, 전시용으로 제작하고, 출시 전 제품은 NDA 상담이 가능합니다.</p></article>
+      <article><h3><small>Sculpture</small><span data-i18n="sv4t">조형물</span></h3><p data-i18n="sv4p">브랜드 캐릭터와 오브제 조형물. 형태 설계부터 도색 마감까지 진행합니다.</p></article>
+      <article><h3><small>Housing</small><span data-i18n="sv5t">하우징 · 케이스</span></h3><p data-i18n="sv5p">기기 외함과 커버류. 치수에 맞춘 분할 출력과 조립, 표면 마감까지 가능합니다.</p></article>
+      <article><h3><small>Custom</small><span data-i18n="sv6t">맞춤 제작</span></h3><p data-i18n="sv6p">위 분류에 없어도 괜찮습니다. 아이디어, 스케치, 사진, 3D 파일 무엇이든 보내주시면 제작 가능 여부부터 답드립니다.</p></article>
     </div>
-    <p class="note"><span data-i18n="brief.note"></span> <a href="#request" data-custom data-track="brief_quick" data-i18n="brief.quick"></a></p>
-  </section>
-
-  <section id="faq" class="section">
-    <div class="section-head"><h2 data-i18n="faq.title"></h2></div>
+  </div>
+</section>
+<section id="shop">
+  <div class="wrap">
+    <p class="en">Shop</p>
+    <h2 data-i18n="shopH">주문 제작 작품</h2>
+    <p class="lead" data-i18n="shopLead">모든 작품은 주문 후 제작합니다. 주문을 남겨주시면 일정과 결제 방법을 안내해 드립니다.</p>
+    <div class="shop">
+      <article class="product">
+        <img src="images/headphone-stand.jpg" alt="이오니아식 기둥 모양 헤드폰 거치대">
+        <div class="body">
+          <span class="badge" data-i18n="made">주문 제작</span>
+          <h3 data-i18n="p1t">이오니아식 기둥 헤드폰 거치대</h3>
+          <p data-i18n="p1p">그리스 여행에서 영감을 받은 고대 이오니아식 기둥 모양 거치대. 소용돌이 장식이 헤드밴드를 넓게 받쳐주고, 출력 후 조립해 완성합니다.</p>
+          <div class="price">₩30,000</div>
+          <a class="btn btn-ghost" href="https://ig.me/m/paros.studio" target="_blank" rel="noopener" data-track="product_request" data-product="ionic-headphone-stand" data-i18n="orderBtn">DM으로 주문 요청</a>
+        </div>
+      </article>
+      <article class="product">
+        <img src="images/trex.jpg" alt="티라노사우루스 골격 모형">
+        <div class="body">
+          <span class="badge" data-i18n="made2">주문 제작</span>
+          <h3 data-i18n="p2t">티라노사우루스 골격 모형</h3>
+          <p data-i18n="p2p">여러 파트로 출력해 조립하는 대형 공룡 골격 모형. 받침대 포함.</p>
+          <div class="price">₩800,000</div>
+          <a class="btn btn-ghost" href="https://ig.me/m/paros.studio" target="_blank" rel="noopener" data-track="product_request" data-product="trex-skeleton" data-i18n="orderBtn2">DM으로 주문 요청</a>
+        </div>
+      </article>
+      <article class="product">
+        <img src="images/seeding-package.jpg" alt="열어둔 레드 시딩 패키지 안에 제품 박스 네 개를 담은 모습" loading="lazy" style="object-position:50% 38%">
+        <div class="body">
+          <span class="badge" data-i18n="made3">주문 제작</span>
+          <h3 data-i18n="p3t">브랜드 디스플레이 오브제 / 시딩 패키지</h3>
+          <p data-i18n="p3p">제품을 키운 대형 디스플레이와, 제품을 담아 보내는 자석 개폐식 시딩 패키지. 로고와 문구까지 재현하고 브랜드 컬러에 맞춥니다.</p>
+          <div class="price"><span data-i18n="p3price">60만원부터</span> <small data-i18n="p3small">/ 개 · 등급별</small></div>
+          <a class="btn btn-primary" href="#inquiry" data-track="product_request" data-product="brand-display" data-i18n="p3btn">견적 문의하기</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section id="process" class="alt">
+  <div class="wrap">
+    <p class="en">Process</p>
+    <h2 data-i18n="procH">상담부터 납품까지,<br>마감 공정을 숨기지 않습니다</h2>
+    <p class="lead" data-i18n="procLead">조립부터 검수까지, 출력 이후에도 다섯 가지 손작업 공정이 이어집니다. 완성품의 품질은 거기서 갈립니다.</p>
+    <figure class="proc-fig"><img src="images/toner-masking.jpg" alt="양각 레터링을 보호하며 마스킹 테이프를 붙인 대형 토너 오브제 세 개" loading="lazy"><figcaption data-i18n="procCap">레터링 마스킹 과정 — 도장 전 손작업</figcaption></figure>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><h3><span data-i18n="s1t">상담 · 샘플 접수</span> <span class="when" data-i18n="s1w">· 사진 또는 실물 샘플</span></h3><p data-i18n="s1p">만들 제품의 사진이나 실물 샘플을 보내주세요. 실물을 직접 보고 치수를 재면 비율과 색상을 더 정확하게 재현할 수 있습니다. 보내주신 샘플은 제작 후 반납해 드립니다. 원하는 크기, 수량, 행사 일정을 함께 알려주시면 가능 여부와 견적을 먼저 확정합니다.</p></div></div>
+      <div class="step hand"><div class="n">2</div><div><h3 data-i18n="s2t">축소 시안(샘플링) 확인</h3><p data-i18n="s2p">본 제작 전에 희망 크기보다 작은 축소 시안을 먼저 만들어 보내드립니다. 예를 들어 실물 5배 크기(55cm)를 원하시면 약 2배 크기로 먼저 제작해, 이렇게 나온 형태가 본 제작에서는 그대로 커진다고 보시면 됩니다. 시안을 보고 색상, 형태, 재질, 마감이 괜찮은지 함께 상담한 뒤 본 제작에 들어갑니다. 샘플링 비용은 본 제작비에서 차감되며, 보내주신 제품 샘플로 대체하실 수도 있습니다. 팬톤·RAL 등 브랜드 컬러 지정도 이 단계에서 확정합니다.</p></div></div>
+      <div class="step"><div class="n">3</div><div><h3 data-i18n="s3t">출력 · 조립</h3><p data-i18n="s3p">대형 오브제는 분할 출력해 조립합니다. 형태가 복잡한 제품도 비율을 유지해 재현합니다.</p></div></div>
+      <div class="step hand"><div class="n">4</div><div><h3 data-i18n="s4t">퍼티 · 샌딩</h3><p data-i18n="s4p">이음선과 출력 결을 메우고 갈아내, 표면을 도장 가능한 상태로 만듭니다. 마감이 무너지면 여기서 무너집니다.</p></div></div>
+      <div class="step hand"><div class="n">5</div><div><h3 data-i18n="s5t">프라이머 · 도장</h3><p data-i18n="s5p">프라이머부터 지정 색상, 무광·유광 질감까지 스프레이 도장합니다.</p></div></div>
+      <div class="step hand"><div class="n">6</div><div><h3 data-i18n="s6t">레터링</h3><p data-i18n="s6p">양각 글자는 스텐실 마스킹 후 도색하고, 데칼 방식은 곡면에 맞춰 부착합니다. 로고 재현이 핵심 공정입니다.</p></div></div>
+      <div class="step hand"><div class="n">7</div><div><h3 data-i18n="s7t">바니쉬 · 검수</h3><p data-i18n="s7p">보호 코팅 후 표면과 글자를 검수합니다. 완성 사진을 먼저 보내드려 확인받습니다.</p></div></div>
+      <div class="step"><div class="n">8</div><div><h3 data-i18n="s8t">납품</h3><p data-i18n="s8p">택배, 퀵, 직접 전달 중 안전한 방법을 함께 정합니다. 서울권 팝업은 현장 설치까지 상담 가능합니다.</p></div></div>
+    </div>
+  </div>
+</section>
+<section id="pricing">
+  <div class="wrap">
+    <p class="en">Pricing</p>
+    <h2 data-i18n="priceH">가격은 처음부터<br>투명하게</h2>
+    <p class="lead" data-i18n="priceLead">디스플레이 오브제 기준 개당 가격입니다. 가격은 출력 무게가 아니라 마감 품질, 레터링 정밀도, 검수 수준으로 정해집니다. 수량이 많으면 단가를 조정하고, 최종 견적은 제품 형태와 마감 수준을 확인한 뒤 상담에서 확정합니다.</p>
+    <div class="price-grid">
+      <article class="tier"><h3>Standard</h3><div class="amount"><span data-i18n="amt1">60만원</span><small data-i18n="amtFrom">부터 / 개</small></div>
+        <ul>
+          <li data-i18n="t1a">데칼 로고 적용</li>
+          <li data-i18n="t1b">지정 색상 도장, 무광·유광 마감</li>
+          <li data-i18n="t1c">이음선 마감 포함</li>
+          <li data-i18n="t1d">수량 주문 시 단가 조정</li>
+        </ul></article>
+      <article class="tier hot"><span class="badge" data-i18n="hotBadge">대표 등급</span><h3>Premium</h3><div class="amount"><span data-i18n="amt2">100만원</span><small data-i18n="amtFrom2">부터 / 개</small></div>
+        <ul>
+          <li data-i18n="t2a">양각 로고 + 마스킹 도색 레터링</li>
+          <li data-i18n="t2b">고마감 샌딩·도장, 실물 질감 재현</li>
+          <li data-i18n="t2c">곡면 레터링, 세부 문구까지 재현</li>
+          <li data-i18n="t2d">수량 주문 시 단가 조정</li>
+        </ul></article>
+    </div>
+    <p class="price-note" data-i18n="priceNote">셋업비(설계·형상 모델링)는 제품 복잡도에 따라 별도로 상담합니다. 축소 시안(샘플링) 비용은 본 제작비에서 차감되며, 보내주신 제품 샘플로 대체하실 수도 있습니다. 같은 디자인을 추가 제작하면 설계가 재사용되어 개당 비용이 낮아집니다. 아래에서 예상 금액을 확인하고 그대로 문의 메시지를 만들어 보내주세요.</p>
+  </div>
+</section>
+<section id="inquiry" style="padding-top:8px">
+  <div class="wrap">
+    <div class="funnel">
+      <p class="en" >Get a Quote</p>
+      <h2 data-i18n="fH">30초면 문의 준비 끝</h2>
+      <p class="lead" data-i18n="fLead">등급과 수량을 고르면 예상 금액과 문의 메시지가 자동으로 만들어집니다. 복사해서 인스타그램 DM으로 보내주세요.</p>
+      <p class="sample-note" data-i18n="sampleNote"><b>제품 사진 또는 실물 샘플을 보내주세요.</b> 실물을 직접 보고 치수를 재면 더 정확하게 만들 수 있고, 샘플은 반납해 드립니다. 본 제작 전에는 축소 시안(샘플링)을 먼저 보내 색상·형태·재질·마감을 확인합니다. 샘플링 비용은 본 제작비에서 차감되며, 보내주신 제품 샘플로 대체하실 수도 있습니다.</p>
+      <div class="f-grid">
+        <div>
+          <div class="field"><label data-i18n="fGrade">등급</label>
+            <div class="chips" id="gradeChips">
+              <button type="button" data-grade="standard" data-price="600000">Standard · <span data-i18n="gStd">60만원부터</span></button>
+              <button type="button" class="on" data-grade="premium" data-price="1000000">Premium · <span data-i18n="gPrm">100만원부터</span></button>
+            </div></div>
+          <div class="field"><label data-i18n="fQty">수량</label>
+            <div class="qty"><button type="button" id="qtyMinus" aria-label="수량 줄이기">−</button><b id="qtyVal">1개</b><button type="button" id="qtyPlus" aria-label="수량 늘리기">+</button></div></div>
+          <div class="field"><label for="product" data-i18n="fProduct">만들 제품</label>
+            <input type="text" id="product" autocomplete="off"></div>
+          <div class="field"><label data-i18n="fSize">원하는 크기</label>
+            <div class="chips" id="sizeChips">
+              <button type="button" data-size="40">40cm급</button>
+              <button type="button" class="on" data-size="55">55cm급</button>
+              <button type="button" data-size="70">70cm+</button>
+              <button type="button" data-size="ask" data-i18n="sizeAsk">상담 희망</button>
+            </div></div>
+          <div class="field"><label for="deadline" data-i18n="fDate">필요한 날짜 (행사 일정)</label>
+            <input type="date" id="deadline"></div>
+        </div>
+        <div>
+          <div class="estimate"><div class="lbl" data-i18n="estLbl">예상 금액 · ESTIMATE</div><div class="big" id="estimateBig">100만원부터</div>
+            <p id="estimateSub"></p></div>
+          <div class="msg ph-no-capture" id="msgBox"></div>
+          <div class="f-actions">
+            <button class="btn btn-white" id="copyBtn" type="button" data-track="copy_message" data-i18n="copyBtn">문의 메시지 복사</button>
+            <a class="btn btn-line" href="https://ig.me/m/paros.studio" target="_blank" rel="noopener" data-track="send_dm" data-i18n="dmBtn">인스타그램 DM 열기</a>
+            <a class="btn btn-line ph-no-capture" data-track="send_email" id="mailBtn" href="#" data-i18n="mailBtn">이메일로 보내기</a>
+            <span class="copied" id="copied" data-i18n="copied">복사됐어요 ✓</span>
+          </div>
+          <p class="pdf-note"><span data-i18n="pdfNote">자세한 의뢰는 제작 의뢰서(PDF)를 작성해 보내주시면 더 정확한 견적이 가능합니다.</span>
+            <a href="paros-request-form.pdf" data-track="brief_download" target="_blank" rel="noopener" data-i18n="pdfLink">의뢰서 PDF 내려받기 →</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="faq" style="padding-top:8px">
+  <div class="wrap">
+    <p class="en">FAQ</p>
+    <h2 data-i18n="faqH">자주 묻는 질문</h2>
     <div class="faq">
-      <details><summary data-i18n="faq.q1"></summary><p data-i18n="faq.a1"></p></details>
-      <details><summary data-i18n="faq.q2"></summary><p data-i18n="faq.a2"></p></details>
-      <details><summary data-i18n="faq.q3"></summary><p data-i18n="faq.a3"></p></details>
-      <details><summary data-i18n="faq.q4"></summary><p data-i18n="faq.a4"></p></details>
-      <details><summary data-i18n="faq.q5"></summary><p data-i18n="faq.a5"></p></details>
-      <details><summary data-i18n="faq.q6"></summary><p data-i18n="faq.a6"></p></details>
-      <details><summary data-i18n="faq.q7"></summary><p data-i18n="faq.a7"></p></details>
+      <details><summary data-i18n="q1">제작 기간은 얼마나 걸리나요?</summary><p class="a" data-i18n="a1">단품 기준 보통 2–3주입니다. 형태가 복잡하거나 수량이 많으면 길어질 수 있어, 행사 일정이 정해져 있으면 문의할 때 날짜를 먼저 알려주세요. 일정에 맞춰 제작 가능 여부를 바로 확인해 드립니다.</p></details>
+      <details><summary data-i18n="q2">3D 파일이 없어도 제작할 수 있나요?</summary><p class="a" data-i18n="a2">네. 실물 샘플, 도면, 사진이나 스케치를 바탕으로 설계·모델링부터 진행합니다. 실물 샘플을 보내주시면 직접 보고 치수를 재어 더 정확하게 만들 수 있고, 샘플은 제작 후 반납해 드립니다. 설계 비용은 셋업비로 견적에 별도 반영됩니다.</p></details>
+      <details><summary data-i18n="q10">본 제작 전에 시안을 먼저 볼 수 있나요?</summary><p class="a" data-i18n="a10">네. 희망 크기보다 작은 축소 시안(샘플링)을 먼저 제작해 보내드립니다. 예를 들어 실물 5배 크기(55cm)를 원하시면 약 2배 크기로 먼저 만들어, 형태는 그대로 커지는 것으로 보시면 됩니다. 시안을 보고 색상, 형태, 재질, 마감이 괜찮은지 상담한 뒤 본 제작에 들어갑니다. 샘플링 비용은 본 제작비에서 차감되며, 보내주신 제품 샘플로 대체하실 수도 있습니다.</p></details>
+      <details><summary data-i18n="q3">1개만 주문해도 되나요?</summary><p class="a" data-i18n="a3">네, 1개부터 제작합니다. 같은 디자인을 추가로 제작하면 설계가 재사용되어 개당 비용이 낮아집니다.</p></details>
+      <details><summary data-i18n="q4">색상과 로고를 실물과 똑같이 맞출 수 있나요?</summary><p class="a" data-i18n="a4">지정 색상 도장이 가능하고, 로고는 양각 레터링 또는 데칼로 재현합니다. 제품 실물이나 정확한 색상 정보, 로고 파일을 주시면 재현도가 올라갑니다.</p></details>
+      <details><summary data-i18n="q5">출시 전 제품도 맡겨도 괜찮을까요?</summary><p class="a" data-i18n="a5">보내주신 도면, 파일, 샘플은 의뢰받은 제작에만 사용하고 외부에 공개하지 않습니다. 비밀유지계약(NDA)이 필요하시면 말씀해 주세요.</p></details>
+      <details><summary data-i18n="q6">결제와 세금계산서는 어떻게 되나요?</summary><p class="a" data-i18n="a6">견적과 일정을 확정한 뒤 계좌이체로 정산하면 제작을 시작합니다. 법인·사업자 의뢰는 3.3% 원천징수(사업소득)로 처리하며, 현재 세금계산서는 발행하지 않습니다. 꼭 필요하시면 의뢰 전에 미리 말씀해 주세요.</p></details>
+      <details><summary data-i18n="q7">운송과 설치는 어떻게 하나요?</summary><p class="a" data-i18n="a7">크기와 행사 장소에 따라 택배, 퀵, 직접 전달 중 안전한 방법을 함께 정합니다. 발송 전에 완성품 사진으로 먼저 확인해 드리고, 서울권 팝업은 현장 설치까지 상담 가능합니다.</p></details>
+      <details><summary data-i18n="q9">어떤 소재로 만드나요? 무겁지 않나요?</summary><p class="a" data-i18n="a9">주로 PLA(가볍고 표면 마감이 매끈한 소재), PETG(충격에 강해 운송·반복 사용에 좋은 소재), ABS(강도와 내열성이 좋은 소재) 중 용도에 맞는 것을 씁니다. 목재 목업보다 가벼워 대형 오브제도 운송과 설치가 수월합니다. 설치 기간과 운송 방식을 알려주시면 맞는 소재를 추천해 드립니다.</p></details>
+      <details><summary data-i18n="q8">양산품과 똑같이 나오나요?</summary><p class="a" data-i18n="a8">제작 오브제는 사출 양산품과 질감·광택이 다를 수 있습니다. 투명, 고광택, 인쇄가 필요한 경우 검토 후 가능 여부와 비용을 안내해 드립니다.</p></details>
     </div>
-  </section>
-
-  <section class="section ig">
-    <div>
-      <h2 data-i18n="ig.title"></h2>
-      <p data-i18n="ig.lead"></p>
+  </div>
+</section>
+<section style="padding-top:8px">
+  <div class="wrap">
+    <p class="en">Before You DM</p>
+    <h2 data-i18n="chkH">문의할 때 이 네 가지만<br>알려주세요</h2>
+    <div class="check">
+      <div><b><i>1</i><span data-i18n="c1t">제품 사진 · 샘플</span></b><p data-i18n="c1p">만들 제품의 정면·측면 사진, 또는 실물 샘플. 샘플은 직접 치수를 재고 반납해 드립니다.</p></div>
+      <div><b><i>2</i><span data-i18n="c2t">원하는 크기</span></b><p data-i18n="c2p">높이 기준 cm, 또는 실물 대비 배율로 알려주세요.</p></div>
+      <div><b><i>3</i><span data-i18n="c3t">수량</span></b><p data-i18n="c3p">수량에 따라 개당 단가가 조정됩니다.</p></div>
+      <div><b><i>4</i><span data-i18n="c4t">일정</span></b><p data-i18n="c4p">팝업·행사 날짜와 설치 장소를 알려주세요.</p></div>
     </div>
-    <a class="btn" id="igLink" data-track="instagram_section" target="_blank" rel="noopener"><span data-i18n="ig.cta"></span> <b id="igHandle"></b></a>
-  </section>
-
-  <section id="request" class="section">
-    <div class="section-head">
-      <h2 data-i18n="req.title"></h2>
-      <p data-i18n="req.lead"></p>
-    </div>
-
-    <form id="form" class="form" novalidate>
-      <fieldset class="seg">
-        <legend data-i18n="req.type"></legend>
-        <label><input type="radio" name="type" value="waitlist" checked><span data-i18n="req.type.waitlist"></span></label>
-        <label><input type="radio" name="type" value="custom"><span data-i18n="req.type.custom"></span></label>
-      </fieldset>
-
-      <label class="field" id="itemField">
-        <span data-i18n="req.item"></span>
-        <select name="item" id="item"></select>
-      </label>
-      <label class="field" id="qtyField">
-        <span data-i18n="req.qty"></span>
-        <input type="number" name="quantity" min="1" max="999" value="1" inputmode="numeric">
-      </label>
-      <label class="field">
-        <span data-i18n="req.name"></span>
-        <input type="text" name="name" required autocomplete="name">
-      </label>
-      <label class="field">
-        <span data-i18n="req.contact"></span>
-        <input type="text" name="contact" required autocomplete="email">
-      </label>
-      <label class="field wide">
-        <span data-i18n="req.details"></span>
-        <textarea name="details" rows="5" data-i18n-ph="req.details.ph"></textarea>
-      </label>
-      <label class="field wide">
-        <span data-i18n="req.link"></span>
-        <input type="url" name="link" placeholder="https://">
-      </label>
-      <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-      <div class="wide form-foot">
-        <button class="btn primary" type="submit" id="submit" data-i18n="req.submit"></button>
-        <p id="status" class="status" role="status"></p>
-      </div>
-    </form>
-
-    <div id="dm" class="dm" hidden>
-      <h3 data-i18n="req.dm.title"></h3>
-      <p data-i18n="req.dm.lead"></p>
-      <pre id="dmText"></pre>
-      <div class="actions dm-actions">
-        <a class="btn primary" id="dmEmail" data-track="send_email" data-i18n="req.dm.email"></a>
-        <button class="btn" type="button" id="dmCopy" data-track="send_dm" data-i18n="req.dm.copy"></button>
-      </div>
-      <p id="dmStatus" class="status" role="status"></p>
-    </div>
-  </section>
+  </div>
+</section>
 </main>
-
-<footer class="foot">
-  <div class="brand"><img src="images/logo.svg" alt="" width="28" height="28"><span>Paros Studio</span></div>
-  <p><span data-i18n="foot.loc"></span> · <a id="igFoot" data-track="instagram_footer" target="_blank" rel="noopener"></a></p>
-  <p class="muted">© <span id="year"></span> Paros Studio. <span data-i18n="foot.rights"></span></p>
-  <p class="muted" id="privacy" hidden data-i18n="foot.privacy"></p>
+<footer>
+  <div class="wrap">
+    <div class="brand wordmark" role="img" aria-label="Paros Studio"><span class="wm-line wm-paros" aria-hidden="true"><span>P</span><span>A</span><span>R</span><span>O</span><span>S</span></span><span class="wm-line wm-studio" aria-hidden="true"><span>S</span><span>T</span><span>U</span><span>D</span><span>I</span><span>O</span></span></div>
+    <p data-i18n="footP">서울 기반 디스플레이 오브제 제작 스튜디오<br>대형 디스플레이 오브제 · 시딩 패키지 · 목업 · 조형물 · 하우징 · 맞춤 제작</p>
+    <a href="https://www.instagram.com/paros.studio" data-track="instagram_footer" target="_blank" rel="noopener">Instagram @paros.studio →</a>
+    <a href="mailto:woosik1204@gmail.com">woosik1204@gmail.com</a>
+  </div>
 </footer>
+<div class="sticky">
+  <div class="inner">
+    <div class="txt"><b data-i18n="stickyT">대형 디스플레이 오브제 제작</b><span data-i18n="stickyS">60만원부터 · 단품 2–3주</span></div>
+    <a class="btn btn-primary" href="#inquiry" data-track="sticky_quote" data-i18n="stickyBtn">견적 문의</a>
+  </div>
+</div>
+<script>
+(function(){
+  var EN={
+    navWork:"Work",navSvc:"Services",navShop:"Shop",navPrice:"Pricing",
+    brandSub:"Seoul · Display object fabrication studio",
+    heroH1:"Not 3D printing.<br><span class='hl'>Finished objects.</span>",
+    heroP:"Large display objects for pop-ups and retail, seeding packages, mockups and sculpture. Design and printing are only the start — we assemble, fill, sand, prime, paint, letter and inspect by hand, and deliver a finished piece that doesn't look printed.",
+    ctaQuote:"Request a quote",ctaPrice:"See pricing first",
+    fact1:"Large display objects",fact2:"Raised lettering",fact3:"Brand colour matching",fact4:"2–3 weeks per piece",fact5:"From 1 piece · NDA available",
+    heroCap:"Display objects installed and delivered on site",
+    fabH:"Printing is only the start.<br>Finish decides the quality.",
+    fabP:"A print service takes your file and prints it. We do more: design the form, print in sections, assemble, erase seams and layer lines with filler and sanding, prime and paint in your exact colour, apply raised lettering on curved surfaces, varnish and inspect — a finished object ready to stand in your store.",
+    fl1:"Design",fl2:"Print",fl3:"Assemble",fl4:"Fill · Sand",fl5:"Prime · Paint",fl6:"Lettering",fl7:"Varnish · Inspect",
+    fabNote:"White steps are hand finishing. Most of the working hours happen there.",
+    workH:"Your product, scaled up —<br>as a real object, not a render",
+    workLead:"Below is a cosmetics bottle reproduced at 500%. Scaling is just one option — size, form and proportion are set freely for your event and space. We match the real product's proportions and colour, then assemble, fill and sand the printed sections until the seams disappear.",
+    caseT:"Display object",
+    caseP:"Made for pop-up and retail display and installed at the venue. The lettering is raised and painted through masking, not printed — reproducing the original packaging on a curved surface is the core craft.",
+    spec1:"Scale of this piece",spec2:"Height",spec3b:"Raised",spec3:"Lettering",
+    cap1:"Real product vs display size",cap2:"Fresh print → finished",
+    st1:"Stencil cutting in-house",st1s:"Masking film for lettering",
+    st2:"Every letter by hand",st2s:"Masked, then airbrushed",
+    st3:"Peeling the film",st3s:"Painted lettering, not print",
+    st4:"Same finish, in quantity",st4s:"Delivered in brand colours",
+    svcH:"Display objects up front,<br>everything else inside",
+    svcLead:"Our hero product is the large display object. From seeding packages to housings, if it has a form, ask us. No 3D file needed — a sample or photos are enough to start.",
+    sv1t:"Large display objects",
+    sv1p:"Oversized dummies and mockups for pop-ups, retail and exhibition booths. Strong on curved, lettered products like cosmetics bottles; size and form are designed freely for your space.",
+    tag1:"Oversized dummy",tag2:"Pop-up store",tag3:"Cosmetics display",
+    sv2t:"Seeding packages",
+    sv2p:"Magnetic-close packages that hold your products, for influencer seeding and brand gifting, matched to your logo and brand colour.",
+    sv3t:"Product mockups",
+    sv3p:"Life-size or scaled mockups of unreleased products for review, photography and display. NDA available.",
+    sv4t:"Sculpture",
+    sv4p:"Brand characters and object sculpture, from form design to painted finish.",
+    sv5t:"Housings & cases",
+    sv5p:"Device enclosures and covers, printed in sections to your dimensions, assembled and surface-finished.",
+    sv6t:"Custom fabrication",
+    sv6p:"Not in the list? Send an idea, sketch, photo or 3D file and we'll tell you if we can make it.",
+    shopH:"Made-to-order pieces",
+    shopLead:"Every piece is made to order. Send a request and we'll reply with a timeline and payment details.",
+    made:"Made to order",made2:"Made to order",made3:"Made to order",
+    p1t:"Ionic Column Headphone Stand",
+    p1p:"A headphone stand shaped like an ancient Ionic column, inspired by a trip to Greece. The scrolled capital gives the headband a wide, rounded rest. Printed in parts and assembled.",
+    p2t:"T-Rex Skeleton Model",
+    p2p:"Large multi-part dinosaur skeleton, printed in sections and assembled on a base.",
+    p3t:"Brand Display Object / Seeding Package",
+    p3p:"Your product scaled up into a large display piece, or a magnetic-close seeding package that holds your products. Logo and copy reproduced, colour matched to your brand.",
+    p3price:"From ₩600,000",p3small:"/ piece · by grade",p3btn:"Request a quote",
+    orderBtn:"Order via DM",orderBtn2:"Order via DM",
+    procH:"From consult to delivery,<br>finishing steps included",
+    procLead:"From assembly to inspection, five hand-finishing stages follow the print. That's where quality is decided.",
+    s1t:"Consult · sample intake",s1w:"· photos or a real sample",
+    s1p:"Send photos of the product, or the product itself. Measuring a real sample in hand lets us reproduce proportions and colour more accurately, and your sample is returned after making. Tell us the size, quantity and event date too, and we confirm feasibility and quote first.",
+    s2t:"Scaled-down draft (sampling)",
+    s2p:"Before the full piece, we make and send a smaller draft first. If you want 5× the real product (55cm), for example, we start at about 2× — the form you approve simply scales up for the final piece. We check colour, form, material and finish together, then start production. The sampling cost is deducted from the production price, and the product sample you sent can cover it instead. Pantone and RAL brand colours are locked in at this stage.",
+    s3t:"Print · assemble",
+    s3p:"Large objects are printed in sections and assembled, keeping proportions even for complex forms.",
+    s4t:"Fill · sand",
+    s4p:"Seams and layer lines are filled and sanded until the surface is ready for paint. Finish fails here, or not at all.",
+    s5t:"Prime · paint",
+    s5p:"Spray-painted from primer to your exact colour, matte or gloss.",
+    s6t:"Lettering",
+    s6p:"Raised letters are painted through stencil masking; decals are fitted to curved surfaces. Logo reproduction is the core craft.",
+    s7t:"Varnish · inspect",
+    s7p:"Protective coating, then surface and lettering inspection. We send finished photos for your approval first.",
+    s8t:"Delivery",
+    s8p:"Parcel, same-day courier or hand delivery — whichever is safest. On-site installation in Seoul can be arranged.",
+    priceH:"Pricing,<br>transparent from the start",
+    priceLead:"Per-piece pricing for display objects. Price is set by finish quality, lettering precision and inspection — not by print weight. Quantity adjusts the unit price; the final quote is confirmed after we see the form and finish level.",
+    amt1:"₩600,000",amt2:"₩1,000,000",amtFrom:"+ / piece",amtFrom2:"+ / piece",hotBadge:"Signature grade",
+    t1a:"Decal logo",t1b:"Exact colour paint, matte or gloss",t1c:"Seam finishing included",t1d:"Unit price adjusts with quantity",
+    t2a:"Raised logo + masked painted lettering",t2b:"High-grade sanding and paint, real-product texture",t2c:"Curved-surface lettering, fine copy reproduced",t2d:"Unit price adjusts with quantity",
+    priceNote:"Setup (design and modelling) is quoted separately by complexity. The scaled-down draft (sampling) cost is deducted from the production price, and the product sample you sent can cover it instead. Reordering the same design reuses the design work, so the per-piece cost drops. Check the estimate below and send the ready-made message.",
+    sampleNote:"<b>Send product photos, or the product itself.</b> Measuring a real sample in hand makes the reproduction more accurate, and your sample is returned. Before production we send a scaled-down draft (sampling) so you can check colour, form, material and finish. The sampling cost is deducted from the production price, and the product sample you sent can cover it instead.",
+    fH:"Quote-ready in 30 seconds",
+    fLead:"Pick a grade and quantity — the estimate and inquiry message build themselves. Copy and send by Instagram DM.",
+    fGrade:"Grade",gStd:"from ₩600,000",gPrm:"from ₩1,000,000",fQty:"Quantity",
+    fProduct:"Product to make",fSize:"Size",sizeAsk:"Not sure yet",fDate:"Date needed (event)",
+    estLbl:"ESTIMATE",copyBtn:"Copy inquiry message",dmBtn:"Open Instagram DM",mailBtn:"Send by email",copied:"Copied ✓",
+    pdfNote:"For a detailed commission, fill in the request form (PDF) for a more accurate quote.",
+    pdfLink:"Download request form PDF →",
+    faqH:"Frequently asked questions",
+    q1:"How long does it take?",a1:"Usually 2–3 weeks for a single piece. Complex forms or larger quantities take longer, so tell us your event date first and we'll confirm feasibility right away.",
+    q2:"Do I need a 3D file?",a2:"No. We design and model from a physical sample, drawing, photo or sketch. Send the real product and we measure it in hand for a more accurate reproduction; your sample is returned after making. Design is reflected separately as setup in the quote.",
+    q10:"Can I see a draft before the full piece?",a10:"Yes. We first make a scaled-down draft (sampling) smaller than the final size. If you want 5× the real product (55cm), for example, we start at about 2× — the approved form simply scales up. We check colour, form, material and finish together, then start production. The sampling cost is deducted from the production price, and the product sample you sent can cover it instead.",
+    q3:"Can I order just one?",a3:"Yes, from one piece. Additional pieces of the same design cost less because the design is reused.",
+    q4:"Can colour and logo match the real product?",a4:"Yes — exact colour paint, with the logo as raised lettering or decal. A real sample, colour references and logo files improve fidelity.",
+    q5:"Is my unreleased product safe with you?",a5:"Your drawings, files and samples are used only for your job and never shared. We can sign an NDA on request.",
+    q6:"How do payment and tax invoices work?",a6:"Bank transfer after you confirm the quote and schedule, then making begins. Company orders are handled with 3.3% withholding; we do not currently issue tax invoices — tell us before ordering if you need one.",
+    q7:"How is it delivered and installed?",a7:"Parcel, same-day courier or hand delivery, chosen for safety by size and venue. We send finished photos before shipping, and on-site installation for Seoul pop-ups can be arranged.",
+    q8:"Will it match the mass-produced product?",a8:"Texture and gloss can differ from injection-moulded parts. Clear, high-gloss and printed finishes are reviewed case by case.",
+    whyH:"Not a mockup — your brand,<br>standing there for real",
+    whyLead:"A display object gets photographed and seen up close. A mockup that only works from a distance is not enough. We reproduce complex forms as they are, paint to your brand colour, and finish the surface smooth, so the premium impression carries through.",
+    adv1t:"Complex forms, as they are",adv1p:"Knots, loops and undercuts — curves and structures that wood machining or film cannot make — reproduced in the product's own form.",
+    adv2t:"Brand colour matching",adv2p:"Paint mixed to your Pantone or specified colour and checked beside the real product. No printed-film colour shift.",
+    adv3t:"Smooth surface finish",adv3p:"Seams and layer lines erased with filler and sanding, then primed and painted — no printed look, even up close.",
+    adv4t:"Raised lettering",adv4p:"The logo is raised and painted through masking, not stuck on as a sticker — the original packaging impression, even on curves.",
+    cmpOldT:"Conventional mockups",
+    cmpOld1:"Wood CNC mockups are heavy — at 1m scale transport and installation hurt — and limited on curves and undercuts.",
+    cmpOld2:"Sticker and film finishes show their edges, gloss mismatch and lifting on curves up close.",
+    cmpOld3:"Printed colour drifts from the brand colour, and the difference shows next to the real product.",
+    cmpNew1:"Lightweight material, even at large scale, with knots and loops reproduced exactly.",
+    cmpNew2:"Paint and raised lettering make one continuous surface — premium in photos and in person.",
+    cmpNew3:"Colour mixed against the real product, with matte or gloss texture matched too.",
+    mat1s:"(light, with the smoothest surface finish)",matUse:"Best for",matWhy:"Character",
+    mat1u:"The standard material for indoor pop-up and retail display objects",
+    mat1w:"Light enough to handle at large scale, and takes sanding and paint beautifully.",
+    mat2s:"(impact-resistant, made to last)",matUse2:"Best for",matWhy2:"Character",
+    mat2u:"Objects that travel or are installed repeatedly, and seeding packages",
+    mat2w:"Resists cracking, so it survives transport and storage with strong durability.",
+    mat3s:"(strong and heat-resistant)",matUse3:"Best for",matWhy3:"Character",
+    mat3u:"Device housings and cases, long-term installations",
+    mat3w:"Rigid and heat-resistant, suited to pieces that must hold their form for a long time.",
+    matNote:"Unfamiliar with the material names? That's fine. Tell us about weight, durability, installation period and transport, and we'll choose the right material in consultation. Quotes can vary by material for the same design.",
+    procCap:"Lettering masking — hand work before paint",
+    q9:"What material is it made of? Is it heavy?",a9:"Mainly PLA (light, smoothest finish), PETG (impact-resistant, good for transport and repeated use), or ABS (strong and heat-resistant), chosen for the job. Lighter than a wood mockup, so even large objects transport and install easily. Tell us the installation period and transport method and we'll recommend the right one.",
+    chkH:"Just tell us<br>these four things",
+    c1t:"Product photos · sample",c1p:"Front and side photos, or the real product. We measure your sample in hand and return it.",
+    c2t:"Size you want",c2p:"Height in cm, or scale relative to the real product.",
+    c3t:"Quantity",c3p:"Unit price adjusts with quantity.",
+    c4t:"Schedule",c4p:"Pop-up or event date and installation venue.",
+    footP:"Seoul-based display object fabrication studio<br>Large display objects · Seeding packages · Mockups · Sculpture · Housings · Custom fabrication",
+    stickyT:"Display objects, fabricated",stickyS:"From ₩600,000 · 2–3 weeks",stickyBtn:"Get a quote",floatT:"Design · Print · Finish · Paint",floatS:"Completed and delivered from one studio"
+  };
+  var lang='ko';
+  var nodes=document.querySelectorAll('[data-i18n]');
+  var KO={};
+  nodes.forEach(function(el){KO[el.dataset.i18n]=el.innerHTML;});
+  var state={grade:'premium',price:1000000,qty:1,size:'55'};
+  var product=document.getElementById('product'),deadline=document.getElementById('deadline');
+  var msgBox=document.getElementById('msgBox'),big=document.getElementById('estimateBig');
+  var sub=document.getElementById('estimateSub'),qtyVal=document.getElementById('qtyVal');
+  var mailBtn=document.getElementById('mailBtn');
+  function gradeName(){
+    if(lang==='en')return state.grade==='premium'?'Premium (raised logo)':'Standard (decal logo)';
+    return state.grade==='premium'?'Premium (양각 로고)':'Standard (데칼 로고)';
+  }
+  function sizeName(){
+    if(state.size==='ask')return lang==='en'?'Size to discuss':'크기 상담 희망';
+    return lang==='en'?'About '+state.size+'cm tall':'높이 '+state.size+'cm급';
+  }
+  function money(n){
+    if(lang==='en')return '₩'+n.toLocaleString('en-US');
+    return (n/10000).toLocaleString('ko-KR')+'만원';
+  }
+  function render(){
+    qtyVal.textContent=lang==='en'?String(state.qty):state.qty+'개';
+    big.textContent=money(state.price*state.qty)+(lang==='en'?'+':'부터');
+    sub.textContent=lang==='en'
+      ? gradeName().split(' ')[0]+' × '+state.qty+' (from '+money(state.price)+' each), setup quoted separately. Quantity pricing and the final quote are confirmed in consultation.'
+      : gradeName().split(' ')[0]+' '+state.qty+'개 기준 (개당 '+money(state.price)+'부터), 셋업비 별도. 수량 할인과 최종 견적은 상담에서 확정됩니다.';
+    var lines;
+    if(lang==='en'){
+      lines=["Hello, I'd like to commission a piece from Paros Studio.","",
+        "· Product: "+(product.value.trim()||"(photos to attach)"),
+        "· Size: "+sizeName(),
+        "· Quantity: "+state.qty,
+        "· Grade: "+gradeName(),
+        "· Date needed: "+(deadline.value||"(to discuss)"),
+        "· Sample / draft: I'd like to discuss sending a product sample and a scaled-down draft (sampling).","",
+        "I'll attach product photos. Please send a quote and possible schedule."];
+    }else{
+      lines=["안녕하세요, Paros Studio 제작 문의드립니다.","",
+        "· 제품: "+(product.value.trim()||"(제품 사진 첨부 예정)"),
+        "· 크기: "+sizeName(),
+        "· 수량: "+state.qty+"개",
+        "· 희망 등급: "+gradeName(),
+        "· 필요한 날짜: "+(deadline.value||"(일정 상담 희망)"),
+        "· 샘플/시안: 제품 샘플 발송과 축소 시안(샘플링) 상담 희망합니다.","",
+        "제품 사진 함께 보내드립니다. 견적과 제작 가능 일정 부탁드립니다."];
+    }
+    msgBox.textContent=lines.join("\n");
+    mailBtn.href='mailto:woosik1204@gmail.com?subject='+encodeURIComponent(lang==='en'?'[Commission] Paros Studio inquiry':'[제작 문의] Paros Studio')+'&body='+encodeURIComponent(msgBox.textContent);
+    product.placeholder=lang==='en'?'e.g. Cosmetics toner bottle':'예: 화장품 토너 용기';
+  }
+  function setLang(next){
+    lang=next;
+    document.documentElement.lang=lang;
+    nodes.forEach(function(el){
+      var k=el.dataset.i18n;
+      el.innerHTML=lang==='en'?(EN[k]||KO[k]):KO[k];
+    });
+    document.getElementById('langBtn').textContent=lang==='en'?'한국어':'EN';
+    render();
+  }
+  document.getElementById('langBtn').addEventListener('click',function(){setLang(lang==='ko'?'en':'ko');});
+  document.getElementById('themeBtn').addEventListener('click',function(){
+    var root=document.documentElement;
+    var dark=root.dataset.theme==='dark'||(!root.dataset.theme&&window.matchMedia('(prefers-color-scheme: dark)').matches);
+    root.dataset.theme=dark?'light':'dark';
+  });
+  function chipGroup(id,fn){
+    var box=document.getElementById(id);
+    box.addEventListener('click',function(e){
+      var b=e.target.closest('button');if(!b)return;
+      box.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});
+      b.classList.add('on');fn(b);render();
+    });
+  }
+  chipGroup('gradeChips',function(b){state.grade=b.dataset.grade;state.price=+b.dataset.price;});
+  chipGroup('sizeChips',function(b){state.size=b.dataset.size;});
+  document.getElementById('qtyPlus').addEventListener('click',function(){if(state.qty<50)state.qty++;render();});
+  document.getElementById('qtyMinus').addEventListener('click',function(){if(state.qty>1)state.qty--;render();});
+  product.addEventListener('input',render);
+  deadline.addEventListener('change',render);
+  var copied=document.getElementById('copied');
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    function done(){copied.style.display='inline';setTimeout(function(){copied.style.display='none'},2500);}
+    function fallback(){var ta=document.createElement('textarea');ta.value=msgBox.textContent;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(ta);}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(msgBox.textContent).then(done).catch(fallback);}
+    else fallback();
+  });
+  render();
+})();
+</script>
 
+<script>
+(function(){
+  var root=document.getElementById('heroCarousel');if(!root)return;
+  var slides=root.querySelectorAll('.carousel-slide');
+  var dotsBox=document.getElementById('carouselDots');
+  var now=document.getElementById('carouselNow');
+  var idx=0,timer=null;
+  var reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  slides.forEach(function(_,i){
+    var b=document.createElement('button');
+    b.type='button';b.setAttribute('aria-label','사진 '+(i+1));
+    if(i===0)b.className='on';
+    b.addEventListener('click',function(){go(i);restart();});
+    dotsBox.appendChild(b);
+  });
+  var dots=dotsBox.querySelectorAll('button');
+  function go(i){
+    idx=(i+slides.length)%slides.length;
+    slides.forEach(function(sl,j){sl.classList.toggle('on',j===idx);});
+    dots.forEach(function(d,j){d.classList.toggle('on',j===idx);});
+    now.textContent=('0'+(idx+1)).slice(-2);
+  }
+  function restart(){
+    if(timer)clearInterval(timer);
+    if(reduced)return;
+    timer=setInterval(function(){go(idx+1);},5200);
+  }
+  document.getElementById('carouselPrev').addEventListener('click',function(){go(idx-1);restart();});
+  document.getElementById('carouselNext').addEventListener('click',function(){go(idx+1);restart();});
+  root.addEventListener('mouseenter',function(){if(timer)clearInterval(timer);});
+  root.addEventListener('mouseleave',restart);
+  root.addEventListener('focusin',function(){if(timer)clearInterval(timer);});
+  root.addEventListener('focusout',restart);
+  restart();
+})();
+</script>
 <script src="data.js"></script>
 <script src="analytics.js"></script>
-<script src="app.js"></script>
+<script>
+/* Named events for PostHog. Sends the choices made, never what the visitor typed. */
+(function(){
+  var EVENTS=["product_request","send_email","send_dm","brief_download","copy_message"];
+  function on(sel){var b=document.querySelector(sel+" .on");return b?b.dataset:{};}
+  document.addEventListener("click",function(e){
+    var el=e.target.closest("[data-track]");
+    if(el){
+      var name=el.dataset.track,p={cta:name,lang:document.documentElement.lang};
+      if(el.dataset.product)p.product=el.dataset.product;
+      if(["send_email","send_dm","copy_message"].indexOf(name)>-1){
+        p.grade=on("#gradeChips").grade;p.size=on("#sizeChips").size;
+        p.quantity=parseInt(document.getElementById("qtyVal").textContent,10)||1;
+      }
+      track(EVENTS.indexOf(name)>-1?name:"cta_click",p);
+    }
+    if(e.target.closest("#langBtn"))track("lang_switch",{to:document.documentElement.lang});
+  });
+})();
+</script>
 </body>
 </html>
